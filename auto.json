@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-28T17:31:04.580Z",
+  "atualizado": "2026-11-28T18:29:23.627Z",
   "guia": {
     "playlists": [
       {
@@ -14,7 +14,7 @@
         "nome": "Raiden Densetsu: Raiden Trad - Hall Dos Conquistadores",
         "url": "https://www.youtube.com/playlist?list=PLSSy3oK-pcNU",
         "console": "",
-        "descricao": "31 vídeos"
+        "descricao": "32 vídeos"
       },
       {
         "pid": "PLCebeJpWeQPA",
@@ -268,10 +268,10 @@
     "console": ""
   },
   "gameplayAtual": {
-    "id": "KWJBDjKtuCo",
-    "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆69/85 #28 #halldosconquistadores #lixao",
-    "data": "2026-11-27T03:07:01Z",
-    "playlist": "lives do canal",
+    "id": "Ndclw0sDmt0",
+    "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆69/85 #29 #halldosconquistadores #lixao",
+    "data": "2026-11-28T18:29:23.622Z",
+    "playlist": "ao vivo",
     "jogo": {
       "id": 114,
       "titulo": "Raiden Densetsu: Raiden Trad",
@@ -281,12 +281,18 @@
       "conquistas": 85
     }
   },
-  "aoVivo": null,
-  "aoVivoVertical": null,
+  "aoVivo": {
+    "id": "Ndclw0sDmt0",
+    "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆69/85 #29 #halldosconquistadores #lixao"
+  },
+  "aoVivoVertical": {
+    "id": "sESv2TmJOSM",
+    "titulo": "📱 VERTICAL | Raiden Densetsu: Raiden Trad 🏆 69/85 #29 | #HallDosConquistadores #Lixao"
+  },
   "proxima": null,
   "proximaVertical": null,
   "placar": {
-    "atualizado": "2026-11-28T17:31:04.580Z",
+    "atualizado": "2026-11-28T18:29:23.626Z",
     "consoles": [
       {
         "nome": "PlayStation",
@@ -331,7 +337,7 @@
         "zerados": 7,
         "emLive": 0,
         "emAndamento": 2,
-        "tempoSeg": 949757
+        "tempoSeg": 949817
       },
       {
         "nome": "NES/Famicom",
@@ -1462,14 +1468,14 @@
         "titulo": "Mario Party",
         "console": "Nintendo 64",
         "imagem": "https://media.retroachievements.org/Images/040160.png",
-        "conquistas": 56,
-        "ganhas": 56,
+        "conquistas": 55,
+        "ganhas": 55,
         "pct": 100,
         "platinado": true,
         "zerado": true,
         "data": "2025-05-30T23:24:51+00:00",
         "emLive": false,
-        "tempoSeg": 95144
+        "tempoSeg": 95204
       },
       {
         "id": 11383,
