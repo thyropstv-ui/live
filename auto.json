@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-28T19:39:25.810Z",
+  "atualizado": "2026-11-28T20:34:04.998Z",
   "guia": {
     "playlists": [
       {
@@ -270,29 +270,23 @@
   "gameplayAtual": {
     "id": "2MzocH0nRVw",
     "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆69/85 #29 #halldosconquistadores #lixao",
-    "data": "2026-11-28T19:39:25.806Z",
-    "playlist": "ao vivo",
+    "data": "2026-11-28T20:17:03Z",
+    "playlist": "lives do canal",
     "jogo": {
       "id": 114,
       "titulo": "Raiden Densetsu: Raiden Trad",
       "console": "Genesis/Mega Drive",
       "imagem": "https://media.retroachievements.org/Images/064550.png",
-      "ganhas": 70,
+      "ganhas": 72,
       "conquistas": 85
     }
   },
-  "aoVivo": {
-    "id": "2MzocH0nRVw",
-    "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆69/85 #29 #halldosconquistadores #lixao"
-  },
-  "aoVivoVertical": {
-    "id": "5TWCYWIS4mg",
-    "titulo": "📱 VERTICAL | Raiden Densetsu: Raiden Trad 🏆 69/85 #29 | #HallDosConquistadores #Lixao"
-  },
+  "aoVivo": null,
+  "aoVivoVertical": null,
   "proxima": null,
   "proximaVertical": null,
   "placar": {
-    "atualizado": "2026-11-28T19:39:25.809Z",
+    "atualizado": "2026-11-28T20:34:04.998Z",
     "consoles": [
       {
         "nome": "PlayStation",
@@ -328,7 +322,7 @@
         "zerados": 7,
         "emLive": 5,
         "emAndamento": 1,
-        "tempoSeg": 524752
+        "tempoSeg": 527967
       },
       {
         "nome": "Nintendo 64",
@@ -419,13 +413,13 @@
         "console": "Genesis/Mega Drive",
         "imagem": "https://media.retroachievements.org/Images/064550.png",
         "conquistas": 85,
-        "ganhas": 70,
-        "pct": 82,
+        "ganhas": 72,
+        "pct": 85,
         "platinado": false,
         "zerado": false,
-        "data": "2026-11-28T19:33:06+00:00",
+        "data": "2026-11-28T20:11:41+00:00",
         "emLive": true,
-        "tempoSeg": 221628
+        "tempoSeg": 224843
       },
       {
         "id": 22873,
@@ -1636,6 +1630,32 @@
   },
   "conquistas": [
     {
+      "id": 312068,
+      "titulo": "Minimalist VII",
+      "descricao": "Complete Stage 7 without upgrades",
+      "pontos": 25,
+      "imagem": "https://media.retroachievements.org/Badge/345273.png",
+      "jogo": "Raiden Densetsu: Raiden Trad",
+      "jogoId": 114,
+      "console": "Genesis/Mega Drive",
+      "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
+      "data": "2026-11-28T20:11:41Z",
+      "hardcore": true
+    },
+    {
+      "id": 312053,
+      "titulo": "Be Merciful V",
+      "descricao": "Complete Stage 5 don't shotting or dropped bombs during Boss fight",
+      "pontos": 25,
+      "imagem": "https://media.retroachievements.org/Badge/345258.png",
+      "jogo": "Raiden Densetsu: Raiden Trad",
+      "jogoId": 114,
+      "console": "Genesis/Mega Drive",
+      "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
+      "data": "2026-11-28T19:54:50Z",
+      "hardcore": true
+    },
+    {
       "id": 312035,
       "titulo": "Be Merciful III",
       "descricao": "Complete Stage 3 don't shotting or dropped bombs during Boss fight",
@@ -1711,32 +1731,6 @@
       "console": "Genesis/Mega Drive",
       "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
       "data": "2026-11-27T01:23:21Z",
-      "hardcore": true
-    },
-    {
-      "id": 312049,
-      "titulo": "Unfinished Enemy Fortress [Ace]",
-      "descricao": "Complete Stage 5 on Hard difficulty without dying",
-      "pontos": 10,
-      "imagem": "https://media.retroachievements.org/Badge/345254.png",
-      "jogo": "Raiden Densetsu: Raiden Trad",
-      "jogoId": 114,
-      "console": "Genesis/Mega Drive",
-      "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
-      "data": "2026-11-27T01:10:05Z",
-      "hardcore": true
-    },
-    {
-      "id": 312048,
-      "titulo": "Unfinished Enemy Fortress [Hard]",
-      "descricao": "Complete Stage 5 on Hard difficulty",
-      "pontos": 5,
-      "imagem": "https://media.retroachievements.org/Badge/345253.png",
-      "jogo": "Raiden Densetsu: Raiden Trad",
-      "jogoId": 114,
-      "console": "Genesis/Mega Drive",
-      "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
-      "data": "2026-11-27T01:10:05Z",
       "hardcore": true
     }
   ]
