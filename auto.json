@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-29T09:41:18.617Z",
+  "atualizado": "2026-11-29T10:42:34.047Z",
   "guia": {
     "playlists": [
       {
@@ -286,7 +286,7 @@
   "proxima": null,
   "proximaVertical": null,
   "placar": {
-    "atualizado": "2026-11-29T09:41:18.617Z",
+    "atualizado": "2026-11-29T10:42:34.046Z",
     "consoles": [
       {
         "nome": "PlayStation",
@@ -1405,7 +1405,7 @@
         "id": 624,
         "titulo": "Mega Man X3",
         "console": "SNES/Super Famicom",
-        "imagem": "https://media.retroachievements.org/Images/038324.png",
+        "imagem": "https://media.retroachievements.org/Images/173382.png",
         "conquistas": 61,
         "ganhas": 61,
         "pct": 100,
@@ -1419,7 +1419,7 @@
         "id": 629,
         "titulo": "Mega Man X2",
         "console": "SNES/Super Famicom",
-        "imagem": "https://media.retroachievements.org/Images/023582.png",
+        "imagem": "https://media.retroachievements.org/Images/173383.png",
         "conquistas": 70,
         "ganhas": 70,
         "pct": 100,
