@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-30T21:41:33.001Z",
+  "atualizado": "2026-11-30T22:54:13.069Z",
   "guia": {
     "playlists": [
       {
@@ -14,7 +14,7 @@
         "nome": "Raiden Densetsu: Raiden Trad - Hall Dos Conquistadores",
         "url": "https://www.youtube.com/playlist?list=PLSSy3oK-pcNU",
         "console": "",
-        "descricao": "34 vídeos"
+        "descricao": "35 vídeos"
       },
       {
         "pid": "PLCebeJpWeQPA",
@@ -283,10 +283,18 @@
   },
   "aoVivo": null,
   "aoVivoVertical": null,
-  "proxima": null,
-  "proximaVertical": null,
+  "proxima": {
+    "id": "DKPjK7A7xIA",
+    "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆71/85 #30 #halldosconquistadores #lixao",
+    "inicio": "2026-12-02T00:30:00Z"
+  },
+  "proximaVertical": {
+    "id": "zug6lKulux8",
+    "titulo": "📱 VERTICAL | Raiden Densetsu: Raiden Trad 🏆 71/85 #30 | #HallDosConquistadores #Lixao",
+    "inicio": "2026-12-02T00:30:00Z"
+  },
   "placar": {
-    "atualizado": "2026-11-30T21:41:33.001Z",
+    "atualizado": "2026-11-30T22:54:13.068Z",
     "consoles": [
       {
         "nome": "PlayStation",
