@@ -56,8 +56,16 @@ jobs:
             try {
               const r = await fetch("https://api.fish.audio/model/" + id);
               if (r.ok) {
-                const s = (await r.json()).samples?.[0];
-                if (s?.task_id) audio = "https://platform.r2.fish.audio/task/" + s.task_id + ".mp3";
+                const j = await r.json();
+                for (const s of j.samples || []) {
+                  if (!s.task_id) continue;
+                  const c = "https://platform.r2.fish.audio/task/" + s.task_id + ".mp3";
+                  try {
+                    const t = await fetch(c, { method: "HEAD" });
+                    if (t.ok && (t.headers.get("content-type") || "").startsWith("audio")) { audio = c; break; }
+                  } catch (e) {}
+                }
+                if (!audio) console.warn("sem amostra utilizável:", v.nome);
               } else console.warn("API", r.status, v.nome);
             } catch (e) { console.warn("API falhou:", v.nome); }
             if (!thumbnail) {
