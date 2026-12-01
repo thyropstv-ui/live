@@ -90,8 +90,15 @@ function monta(){
 qs("#vx").onclick=fechaVideo;
 qs("#vdlg").addEventListener("click",e=>{if(e.target===qs("#vdlg"))fechaVideo()});
 qs("#vdlg").addEventListener("close",()=>{const v=qs("#vv");qs("#vif").removeAttribute("src");v.pause();v.removeAttribute("src")});
+async function carregaMemes(){
+  const k="troque-esta-chave"; // a mesma do workflow
+  const t=await (await fetch("memes.dat")).text();
+  const b=Uint8Array.from(atob(t.trim()),c=>c.charCodeAt(0));
+  for(let i=0;i<b.length;i++)b[i]^=k.charCodeAt(i%k.length);
+  return JSON.parse(new TextDecoder().decode(b));
+}
 (async function(){
-  try{memes=await carregaJson("memes.json")}catch(e){return erroCarga(qs("main"),"Não foi possível carregar o memes.json.")}
+  try{memes=await carregaMemes()}catch(e){return erroCarga(qs("main"),"Não foi possível carregar o memes.json.")}
   monta();
   qs("#busca").addEventListener("input",e=>{
     const q=e.target.value.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();let n=0;
