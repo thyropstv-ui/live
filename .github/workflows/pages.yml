@@ -1,32 +1,41 @@
 name: Deploy Pages
+
 on:
   push:
     branches: [main]
   workflow_dispatch:
+
 permissions:
   contents: read
   pages: write
   id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
 jobs:
   deploy:
-    runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout
+        uses: actions/checkout@v4
 
       - name: Gerar memes.dat
         env:
           MEMES_JSON: ${{ secrets.MEMES_JSON }}
         run: |
           node -e '
-          const k="troque-esta-chave";
-          const b=Buffer.from(process.env.MEMES_JSON,"utf8");
+          if (!process.env.MEMES_JSON) throw new Error("Secret MEMES_JSON ausente ou vazio.");
+          const k = "troque-esta-chave";
+          const b = Buffer.from(process.env.MEMES_JSON, "utf8");
           JSON.parse(b.toString());
-          const o=Buffer.alloc(b.length);
-          for(let i=0;i<b.length;i++)o[i]=b[i]^k.charCodeAt(i%k.length);
-          require("fs").writeFileSync("memes.dat",o.toString("base64"));
+          const o = Buffer.alloc(b.length);
+          for (let i = 0; i < b.length; i++) o[i] = b[i] ^ k.charCodeAt(i % k.length);
+          require("fs").writeFileSync("memes.dat", o.toString("base64"));
           '
 
       - name: Gerar vozes.dat
@@ -35,6 +44,7 @@ jobs:
         run: |
           node --input-type=module <<'EOF'
           import fs from "fs/promises";
+          if (!process.env.VOZES_JSON) throw new Error("Secret VOZES_JSON ausente ou vazio.");
           const k = "troque-esta-chave";
           const src = JSON.parse(process.env.VOZES_JSON);
           await fs.mkdir("assets/vozes", { recursive: true });
@@ -77,9 +87,14 @@ jobs:
           console.log(out.filter(v => v.audio).length + "/" + out.length + " vozes com amostra");
           EOF
 
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
         with:
           path: .
-      - id: deployment
+
+      - name: Deploy to GitHub Pages
+        id: deployment
         uses: actions/deploy-pages@v4
