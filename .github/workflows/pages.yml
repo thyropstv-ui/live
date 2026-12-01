@@ -40,14 +40,14 @@ jobs:
 
       - name: Gerar vozes.dat
         env:
-          VOZES_B64: ${{ secrets.VOZES_B64 }}
+          VOZES_JSON: ${{ secrets.VOZES_JSON }}
         run: |
           node --input-type=module <<'EOF'
           import fs from "fs/promises";
           import zlib from "zlib";
-          if (!process.env.VOZES_B64) throw new Error("Secret VOZES_B64 ausente ou vazio.");
+          if (!process.env.VOZES_JSON) throw new Error("Secret VOZES_JSON ausente ou vazio.");
           const k = "troque-esta-chave";
-          const rawJson = zlib.gunzipSync(Buffer.from(process.env.VOZES_B64.trim(), "base64")).toString("utf8");
+          const rawJson = zlib.gunzipSync(Buffer.from(process.env.VOZES_JSON.trim(), "base64")).toString("utf8");
           const src = JSON.parse(rawJson);
           await fs.mkdir("assets/vozes", { recursive: true });
           const EXT = { "image/webp": "webp", "image/png": "png", "image/jpeg": "jpg", "image/gif": "gif" };
