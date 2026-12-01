@@ -1,0 +1,10 @@
+# Pastas
+audio/
+overlay/
+python/
+scripts/
+
+# Arquivos
+custom_voices.json
+memes.json
+.env
