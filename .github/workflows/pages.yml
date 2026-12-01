@@ -40,34 +40,38 @@ jobs:
 
       - name: Gerar vozes.dat
         env:
-          VOZES_JSON: ${{ secrets.VOZES_JSON }}
+          VOZES_B64: ${{ secrets.VOZES_B64 }}
         run: |
           node --input-type=module <<'EOF'
           import fs from "fs/promises";
-          if (!process.env.VOZES_JSON) throw new Error("Secret VOZES_JSON ausente ou vazio.");
+          import zlib from "zlib";
+          if (!process.env.VOZES_B64) throw new Error("Secret VOZES_B64 ausente ou vazio.");
           const k = "troque-esta-chave";
-          const src = JSON.parse(process.env.VOZES_JSON);
+          const rawJson = zlib.gunzipSync(Buffer.from(process.env.VOZES_B64.trim(), "base64")).toString("utf8");
+          const src = JSON.parse(rawJson);
           await fs.mkdir("assets/vozes", { recursive: true });
           const EXT = { "image/webp": "webp", "image/png": "png", "image/jpeg": "jpg", "image/gif": "gif" };
 
           async function resolve(v, i) {
             const { id, ...resto } = v;
-            let audio = "", thumbnail = String(v.thumbnail || "").trim();
-            try {
-              const r = await fetch("https://api.fish.audio/model/" + id);
-              if (r.ok) {
-                const j = await r.json();
-                for (const s of j.samples || []) {
-                  if (!s.task_id) continue;
-                  const c = "https://platform.r2.fish.audio/task/" + s.task_id + ".mp3";
-                  try {
-                    const t = await fetch(c, { method: "HEAD" });
-                    if (t.ok && (t.headers.get("content-type") || "").startsWith("audio")) { audio = c; break; }
-                  } catch (e) {}
-                }
-                if (!audio) console.warn("sem amostra utilizável:", v.nome);
-              } else console.warn("API", r.status, v.nome);
-            } catch (e) { console.warn("API falhou:", v.nome); }
+            let audio = String(v.audio || "").trim(), thumbnail = String(v.thumbnail || "").trim();
+            if (!audio) {
+              try {
+                const r = await fetch("https://api.fish.audio/model/" + id);
+                if (r.ok) {
+                  const j = await r.json();
+                  for (const s of j.samples || []) {
+                    if (!s.task_id) continue;
+                    const c = "https://platform.r2.fish.audio/task/" + s.task_id + ".mp3";
+                    try {
+                      const t = await fetch(c, { method: "HEAD" });
+                      if (t.ok && (t.headers.get("content-type") || "").startsWith("audio")) { audio = c; break; }
+                    } catch (e) {}
+                  }
+                  if (!audio) console.warn("sem amostra utilizável:", v.nome);
+                } else console.warn("API", r.status, v.nome);
+              } catch (e) { console.warn("API falhou:", v.nome); }
+            }
             if (!thumbnail) {
               try {
                 const r = await fetch("https://public-platform.r2.fish.audio/coverimage/" + id);
