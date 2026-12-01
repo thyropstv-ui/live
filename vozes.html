@@ -199,13 +199,12 @@ function cartao(v, catNome, subNome){
   const fontes = [];
   const t = String(v.thumbnail || "").trim();
   if (t) fontes.push(/^https?:\/\//i.test(t) ? t : (t.includes("/") ? t : "assets/vozes/" + t).split("/").map(encodeURIComponent).join("/"));
-  fontes.push(COVER_CDN + v.id, COVER_RAW + v.id);
   let passo = 0;
   img.onerror = () => {
     if (++passo < fontes.length) img.src = fontes[passo];
     else { img.style.display = "none"; letra.style.display = "grid"; }
   };
-  img.src = fontes[0];
+  if (fontes.length) img.src = fontes[0]; else img.onerror();
 
   const btnNome = wrap.querySelector(".nome");
   btnNome.querySelector("span").textContent = nome;
@@ -245,34 +244,23 @@ function solta(){
 }
 
 async function tocar(v, wrap, btn, ds){
-  if (atual && atual.id === v.id && audio) {
+  if (atual && atual.nome === v.nome && audio) {
     if (audio.paused) audio.play(); else audio.pause();
     return;
   }
   if (audio) { audio.pause(); audio.src = ""; solta(); audio = null; atual = null; }
+  if (!v.audio) { ds.textContent = "amostra indisponível"; ds.classList.add("ruim"); return; }
 
-  btn.disabled = true; btn.innerHTML = SPIN;
-  const m = await meta(v.id);
-  btn.disabled = false;
-  if (!m) {
-    btn.innerHTML = PLAY;
-    ds.textContent = "amostra indisponível"; ds.classList.add("ruim");
-    return;
-  }
-
-  const urls = [TASK_AUDIO + m.task + ".mp3", m.signed].filter(Boolean);
-  const a = new Audio(); let i = 0;
-  audio = a; atual = { id: v.id, btn, wrap };
+  const a = new Audio(v.audio);
+  audio = a; atual = { nome: v.nome, btn, wrap };
   a.onplaying = () => { btn.innerHTML = PAUSE; wrap.classList.add("tocando"); };
   a.onpause   = () => { btn.innerHTML = PLAY;  wrap.classList.remove("tocando"); };
   a.onended   = () => { btn.innerHTML = PLAY;  wrap.classList.remove("tocando"); audio = null; atual = null; };
   a.onerror   = () => {
     if (audio !== a) return;
-    if (++i < urls.length) { a.src = urls[i]; a.play().catch(() => {}); return; }
     solta(); ds.textContent = "amostra indisponível"; ds.classList.add("ruim");
     audio = null; atual = null;
   };
-  a.src = urls[0];
   a.play().catch(() => {});
 }
 
@@ -370,9 +358,17 @@ function vozesEmbutidas(){
   catch (e) { return null; }
 }
 
+async function carregaVozesDat(){
+  const k = "troque-esta-chave"; // a mesma do workflow
+  const t = await (await fetch("vozes.dat")).text();
+  const b = Uint8Array.from(atob(t.trim()), c => c.charCodeAt(0));
+  for (let i = 0; i < b.length; i++) b[i] ^= k.charCodeAt(i % k.length);
+  return JSON.parse(new TextDecoder().decode(b));
+}
+
 async function init(){
   let vozes;
-  try { vozes = await carregaVozes(); }
+  try { vozes = await carregaVozesDat(); } catch (e) { vozes = null; }
   catch (e) { vozes = vozesEmbutidas(); }   // sem servidor (arquivo aberto direto do computador)
   if (!vozes || !vozes.length) {
     $("#vazio").hidden = false;
