@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-02T11:59:30.329Z",
+  "atualizado": "2026-12-02T13:53:23.351Z",
   "guia": {
     "playlists": [
       {
@@ -14,7 +14,7 @@
         "nome": "Raiden Densetsu: Raiden Trad - Hall Dos Conquistadores",
         "url": "https://www.youtube.com/playlist?list=PLSSy3oK-pcNU",
         "console": "",
-        "descricao": "37 vídeos"
+        "descricao": "38 vídeos"
       },
       {
         "pid": "PLCebeJpWeQPA",
@@ -268,10 +268,10 @@
     "console": ""
   },
   "gameplayAtual": {
-    "id": "iPJCxtXrawU",
+    "id": "5PQIxvapnBI",
     "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆75/85 #31 #halldosconquistadores #lixao",
-    "data": "2026-12-02T11:59:30.324Z",
-    "playlist": "ao vivo",
+    "data": "2026-12-02T13:46:04Z",
+    "playlist": "lives do canal",
     "jogo": {
       "id": 114,
       "titulo": "Raiden Densetsu: Raiden Trad",
@@ -281,14 +281,8 @@
       "conquistas": 85
     }
   },
-  "aoVivo": {
-    "id": "iPJCxtXrawU",
-    "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆75/85 #31 #halldosconquistadores #lixao"
-  },
-  "aoVivoVertical": {
-    "id": "BgFjuufv2Dw",
-    "titulo": "📱 VERTICAL | Raiden Densetsu: Raiden Trad 🏆 75/85 #31 | #HallDosConquistadores #Lixao"
-  },
+  "aoVivo": null,
+  "aoVivoVertical": null,
   "proxima": {
     "id": "n7zUrYWO3B4",
     "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆75/85 #32 #halldosconquistadores #lixao",
@@ -300,7 +294,7 @@
     "inicio": "2026-12-03T00:30:00Z"
   },
   "placar": {
-    "atualizado": "2026-12-02T11:59:30.329Z",
+    "atualizado": "2026-12-02T13:53:23.351Z",
     "consoles": [
       {
         "nome": "PlayStation",
