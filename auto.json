@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-02T16:00:00.160Z",
+  "atualizado": "2026-12-02T17:46:17.052Z",
   "guia": {
     "playlists": [
       {
@@ -294,7 +294,7 @@
     "inicio": "2026-12-03T00:30:00Z"
   },
   "placar": {
-    "atualizado": "2026-12-02T16:00:00.160Z",
+    "atualizado": "2026-12-02T17:46:17.052Z",
     "consoles": [
       {
         "nome": "PlayStation",
@@ -1716,11 +1716,11 @@
       "hardcore": true
     },
     {
-      "id": 312065,
-      "titulo": "Enemy Air Space [Hard]",
-      "descricao": "Complete Stage 7 on Hard difficulty",
+      "id": 312066,
+      "titulo": "Enemy Air Space [Ace]",
+      "descricao": "Complete Stage 7 on Hard difficulty without dying",
       "pontos": 10,
-      "imagem": "https://media.retroachievements.org/Badge/345270.png",
+      "imagem": "https://media.retroachievements.org/Badge/345271.png",
       "jogo": "Raiden Densetsu: Raiden Trad",
       "jogoId": 114,
       "console": "Genesis/Mega Drive",
@@ -1729,11 +1729,11 @@
       "hardcore": true
     },
     {
-      "id": 312066,
-      "titulo": "Enemy Air Space [Ace]",
-      "descricao": "Complete Stage 7 on Hard difficulty without dying",
+      "id": 312065,
+      "titulo": "Enemy Air Space [Hard]",
+      "descricao": "Complete Stage 7 on Hard difficulty",
       "pontos": 10,
-      "imagem": "https://media.retroachievements.org/Badge/345271.png",
+      "imagem": "https://media.retroachievements.org/Badge/345270.png",
       "jogo": "Raiden Densetsu: Raiden Trad",
       "jogoId": 114,
       "console": "Genesis/Mega Drive",
