@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-04T00:34:55.166Z",
+  "atualizado": "2026-12-04T02:56:31.677Z",
   "guia": {
     "playlists": [
       {
@@ -270,33 +270,31 @@
   "gameplayAtual": {
     "id": "EXSn02ienfA",
     "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆76/85 #39 #halldosconquistadores #lixao",
-    "data": "2026-12-04T00:34:55.163Z",
-    "playlist": "ao vivo",
+    "data": "2026-12-04T02:33:17Z",
+    "playlist": "lives do canal",
     "jogo": {
       "id": 114,
       "titulo": "Raiden Densetsu: Raiden Trad",
       "console": "Genesis/Mega Drive",
       "imagem": "https://media.retroachievements.org/Images/064550.png",
-      "ganhas": 76,
+      "ganhas": 79,
       "conquistas": 85
     }
   },
-  "aoVivo": {
+  "aoVivo": null,
+  "aoVivoVertical": null,
+  "proxima": {
     "id": "EXSn02ienfA",
-    "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆76/85 #39 #halldosconquistadores #lixao"
+    "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆76/85 #39 #halldosconquistadores #lixao",
+    "inicio": "2026-12-04T00:30:00Z"
   },
-  "aoVivoVertical": {
-    "id": "HOxnyWcW3Sc",
-    "titulo": "📱 VERTICAL | Raiden Densetsu: Raiden Trad 🏆 76/85 #39 | #HallDosConquistadores #Lixao"
-  },
-  "proxima": null,
   "proximaVertical": {
     "id": "HOxnyWcW3Sc",
     "titulo": "📱 VERTICAL | Raiden Densetsu: Raiden Trad 🏆 76/85 #39 | #HallDosConquistadores #Lixao",
     "inicio": "2026-12-04T00:30:00Z"
   },
   "placar": {
-    "atualizado": "2026-12-04T00:34:55.166Z",
+    "atualizado": "2026-12-04T02:56:31.677Z",
     "consoles": [
       {
         "nome": "PlayStation",
@@ -332,7 +330,7 @@
         "zerados": 7,
         "emLive": 5,
         "emAndamento": 1,
-        "tempoSeg": 626928
+        "tempoSeg": 635723
       },
       {
         "nome": "Nintendo 64",
@@ -423,13 +421,13 @@
         "console": "Genesis/Mega Drive",
         "imagem": "https://media.retroachievements.org/Images/064550.png",
         "conquistas": 85,
-        "ganhas": 76,
-        "pct": 89,
+        "ganhas": 79,
+        "pct": 93,
         "platinado": false,
         "zerado": false,
-        "data": "2026-12-03T02:50:11+00:00",
+        "data": "2026-12-04T02:30:22+00:00",
         "emLive": true,
-        "tempoSeg": 323804
+        "tempoSeg": 332599
       },
       {
         "id": 22873,
@@ -1640,6 +1638,45 @@
   },
   "conquistas": [
     {
+      "id": 312074,
+      "titulo": "Enemy Fortress [Ace]",
+      "descricao": "Complete Stage 8 on Hard difficulty without dying",
+      "pontos": 25,
+      "imagem": "https://media.retroachievements.org/Badge/345279.png",
+      "jogo": "Raiden Densetsu: Raiden Trad",
+      "jogoId": 114,
+      "console": "Genesis/Mega Drive",
+      "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
+      "data": "2026-12-04T02:30:22Z",
+      "hardcore": true
+    },
+    {
+      "id": 312073,
+      "titulo": "Enemy Fortress [Hard]",
+      "descricao": "Complete Stage 8 on Hard difficulty",
+      "pontos": 10,
+      "imagem": "https://media.retroachievements.org/Badge/345278.png",
+      "jogo": "Raiden Densetsu: Raiden Trad",
+      "jogoId": 114,
+      "console": "Genesis/Mega Drive",
+      "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
+      "data": "2026-12-04T02:30:22Z",
+      "hardcore": true
+    },
+    {
+      "id": 312072,
+      "titulo": "Enemy Fortress [Normal]",
+      "descricao": "Complete Stage 8 on Normal difficulty or above",
+      "pontos": 10,
+      "imagem": "https://media.retroachievements.org/Badge/345277.png",
+      "jogo": "Raiden Densetsu: Raiden Trad",
+      "jogoId": 114,
+      "console": "Genesis/Mega Drive",
+      "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
+      "data": "2026-12-04T02:30:21Z",
+      "hardcore": true
+    },
+    {
       "id": 312076,
       "titulo": "Minimalist VIII",
       "descricao": "Complete Stage 8 without upgrades",
@@ -1702,45 +1739,6 @@
       "console": "Genesis/Mega Drive",
       "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
       "data": "2026-11-28T20:11:41Z",
-      "hardcore": true
-    },
-    {
-      "id": 312053,
-      "titulo": "Be Merciful V",
-      "descricao": "Complete Stage 5 don't shotting or dropped bombs during Boss fight",
-      "pontos": 25,
-      "imagem": "https://media.retroachievements.org/Badge/345258.png",
-      "jogo": "Raiden Densetsu: Raiden Trad",
-      "jogoId": 114,
-      "console": "Genesis/Mega Drive",
-      "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
-      "data": "2026-11-28T19:54:50Z",
-      "hardcore": true
-    },
-    {
-      "id": 312035,
-      "titulo": "Be Merciful III",
-      "descricao": "Complete Stage 3 don't shotting or dropped bombs during Boss fight",
-      "pontos": 50,
-      "imagem": "https://media.retroachievements.org/Badge/345240.png",
-      "jogo": "Raiden Densetsu: Raiden Trad",
-      "jogoId": 114,
-      "console": "Genesis/Mega Drive",
-      "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
-      "data": "2026-11-28T19:33:06Z",
-      "hardcore": true
-    },
-    {
-      "id": 312066,
-      "titulo": "Enemy Air Space [Ace]",
-      "descricao": "Complete Stage 7 on Hard difficulty without dying",
-      "pontos": 10,
-      "imagem": "https://media.retroachievements.org/Badge/345271.png",
-      "jogo": "Raiden Densetsu: Raiden Trad",
-      "jogoId": 114,
-      "console": "Genesis/Mega Drive",
-      "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
-      "data": "2026-11-27T01:31:46Z",
       "hardcore": true
     }
   ]
