@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-05T05:46:48.261Z",
+  "atualizado": "2026-12-05T06:47:10.771Z",
   "guia": {
     "playlists": [
       {
@@ -271,15 +271,7 @@
     "id": "EXSn02ienfA",
     "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆76/85 #39 #halldosconquistadores #lixao",
     "data": "2026-12-04T02:33:17Z",
-    "playlist": "lives do canal",
-    "jogo": {
-      "id": 114,
-      "titulo": "Raiden Densetsu: Raiden Trad",
-      "console": "Genesis/Mega Drive",
-      "imagem": "https://media.retroachievements.org/Images/064550.png",
-      "ganhas": 79,
-      "conquistas": 85
-    }
+    "playlist": "lives do canal"
   },
   "aoVivo": null,
   "aoVivoVertical": null,
