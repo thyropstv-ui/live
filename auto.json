@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-07T11:44:40.941Z",
+  "atualizado": "2026-12-07T12:48:30.811Z",
   "guia": {
     "playlists": [
       {
@@ -270,8 +270,8 @@
   "gameplayAtual": {
     "id": "2xhhUpK8Tf0",
     "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆79/85 #40 #halldosconquistadores #lixao",
-    "data": "2026-12-07T11:44:40.936Z",
-    "playlist": "ao vivo",
+    "data": "2026-12-07T12:26:21Z",
+    "playlist": "lives do canal",
     "jogo": {
       "id": 114,
       "titulo": "Raiden Densetsu: Raiden Trad",
@@ -281,18 +281,12 @@
       "conquistas": 85
     }
   },
-  "aoVivo": {
-    "id": "2xhhUpK8Tf0",
-    "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆79/85 #40 #halldosconquistadores #lixao"
-  },
-  "aoVivoVertical": {
-    "id": "_5YfbU82Ks8",
-    "titulo": "📱 VERTICAL | Raiden Densetsu: Raiden Trad 🏆 79/85 #40 | #HallDosConquistadores #Lixao"
-  },
+  "aoVivo": null,
+  "aoVivoVertical": null,
   "proxima": null,
   "proximaVertical": null,
   "placar": {
-    "atualizado": "2026-12-07T11:44:40.941Z",
+    "atualizado": "2026-12-07T12:48:30.810Z",
     "consoles": [
       {
         "nome": "PlayStation",
