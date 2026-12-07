@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-07T20:20:42.305Z",
+  "atualizado": "2026-12-07T20:36:28.454Z",
   "guia": {
     "playlists": [
       {
@@ -286,7 +286,7 @@
   "proxima": null,
   "proximaVertical": null,
   "placar": {
-    "atualizado": "2026-12-07T20:20:42.305Z",
+    "atualizado": "2026-12-07T20:36:28.454Z",
     "consoles": [
       {
         "nome": "PlayStation",
@@ -302,7 +302,7 @@
         "sigla": "SF",
         "platinados": 18,
         "zerados": 18,
-        "emLive": 2,
+        "emLive": 3,
         "emAndamento": 4,
         "tempoSeg": 1446220
       },
@@ -530,7 +530,7 @@
         "platinado": true,
         "zerado": true,
         "data": "2026-09-16T02:13:12+00:00",
-        "emLive": false,
+        "emLive": true,
         "tempoSeg": 7783
       },
       {
