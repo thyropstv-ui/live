@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-07T14:14:21.584Z",
+  "atualizado": "2026-12-07T15:51:37.249Z",
   "guia": {
     "playlists": [
       {
@@ -283,14 +283,10 @@
   },
   "aoVivo": null,
   "aoVivoVertical": null,
-  "proxima": {
-    "id": "2xhhUpK8Tf0",
-    "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆79/85 #40 #halldosconquistadores #lixao",
-    "inicio": "2026-12-07T11:15:00Z"
-  },
+  "proxima": null,
   "proximaVertical": null,
   "placar": {
-    "atualizado": "2026-12-07T14:14:21.584Z",
+    "atualizado": "2026-12-07T15:51:37.248Z",
     "consoles": [
       {
         "nome": "PlayStation",
