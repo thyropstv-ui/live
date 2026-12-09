@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-09T01:06:09.640Z",
+  "atualizado": "2026-12-09T13:46:41.993Z",
   "guia": {
     "playlists": [
       {
@@ -270,37 +270,23 @@
   "gameplayAtual": {
     "id": "RZzNAaVp7BY",
     "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆79/85 #42 #halldosconquistadores #lixao",
-    "data": "2026-12-09T01:06:09.635Z",
-    "playlist": "ao vivo",
+    "data": "2026-12-09T03:06:19Z",
+    "playlist": "lives do canal",
     "jogo": {
       "id": 114,
       "titulo": "Raiden Densetsu: Raiden Trad",
       "console": "Genesis/Mega Drive",
       "imagem": "https://media.retroachievements.org/Images/064550.png",
-      "ganhas": 79,
+      "ganhas": 80,
       "conquistas": 85
     }
   },
-  "aoVivo": {
-    "id": "RZzNAaVp7BY",
-    "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆79/85 #42 #halldosconquistadores #lixao"
-  },
-  "aoVivoVertical": {
-    "id": "mAk20gUevwQ",
-    "titulo": "📱 VERTICAL | Raiden Densetsu: Raiden Trad 🏆 79/85 #42 | #HallDosConquistadores #Lixao"
-  },
-  "proxima": {
-    "id": "RZzNAaVp7BY",
-    "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆79/85 #42 #halldosconquistadores #lixao",
-    "inicio": "2026-12-09T00:30:00Z"
-  },
-  "proximaVertical": {
-    "id": "mAk20gUevwQ",
-    "titulo": "📱 VERTICAL | Raiden Densetsu: Raiden Trad 🏆 79/85 #42 | #HallDosConquistadores #Lixao",
-    "inicio": "2026-12-09T00:30:00Z"
-  },
+  "aoVivo": null,
+  "aoVivoVertical": null,
+  "proxima": null,
+  "proximaVertical": null,
   "placar": {
-    "atualizado": "2026-12-09T01:06:09.640Z",
+    "atualizado": "2026-12-09T13:46:41.993Z",
     "consoles": [
       {
         "nome": "PlayStation",
@@ -336,7 +322,7 @@
         "zerados": 7,
         "emLive": 5,
         "emAndamento": 1,
-        "tempoSeg": 635723
+        "tempoSeg": 651895
       },
       {
         "nome": "Nintendo 64",
@@ -427,13 +413,13 @@
         "console": "Genesis/Mega Drive",
         "imagem": "https://media.retroachievements.org/Images/064550.png",
         "conquistas": 85,
-        "ganhas": 79,
-        "pct": 93,
+        "ganhas": 80,
+        "pct": 94,
         "platinado": false,
         "zerado": false,
-        "data": "2026-12-04T02:30:22+00:00",
+        "data": "2026-12-09T02:56:21+00:00",
         "emLive": true,
-        "tempoSeg": 332599
+        "tempoSeg": 348771
       },
       {
         "id": 22873,
@@ -1644,6 +1630,19 @@
   },
   "conquistas": [
     {
+      "id": 312095,
+      "titulo": "1CC",
+      "descricao": "Complete entire game without using Continue [Normal or above]",
+      "pontos": 25,
+      "imagem": "https://media.retroachievements.org/Badge/345300.png",
+      "jogo": "Raiden Densetsu: Raiden Trad",
+      "jogoId": 114,
+      "console": "Genesis/Mega Drive",
+      "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
+      "data": "2026-12-09T02:56:21Z",
+      "hardcore": true
+    },
+    {
       "id": 312074,
       "titulo": "Enemy Fortress [Ace]",
       "descricao": "Complete Stage 8 on Hard difficulty without dying",
@@ -1732,19 +1731,6 @@
       "console": "Genesis/Mega Drive",
       "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
       "data": "2026-12-02T01:38:48Z",
-      "hardcore": true
-    },
-    {
-      "id": 312068,
-      "titulo": "Minimalist VII",
-      "descricao": "Complete Stage 7 without upgrades",
-      "pontos": 25,
-      "imagem": "https://media.retroachievements.org/Badge/345273.png",
-      "jogo": "Raiden Densetsu: Raiden Trad",
-      "jogoId": 114,
-      "console": "Genesis/Mega Drive",
-      "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
-      "data": "2026-11-28T20:11:41Z",
       "hardcore": true
     }
   ]
