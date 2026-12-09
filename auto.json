@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-08T14:57:47.791Z",
+  "atualizado": "2026-12-09T01:06:09.640Z",
   "guia": {
     "playlists": [
       {
@@ -268,10 +268,10 @@
     "console": ""
   },
   "gameplayAtual": {
-    "id": "-jtb7eC7vYc",
-    "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆79/85 #41 #halldosconquistadores #lixao",
-    "data": "2026-12-08T12:31:20Z",
-    "playlist": "lives do canal",
+    "id": "RZzNAaVp7BY",
+    "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆79/85 #42 #halldosconquistadores #lixao",
+    "data": "2026-12-09T01:06:09.635Z",
+    "playlist": "ao vivo",
     "jogo": {
       "id": 114,
       "titulo": "Raiden Densetsu: Raiden Trad",
@@ -281,8 +281,14 @@
       "conquistas": 85
     }
   },
-  "aoVivo": null,
-  "aoVivoVertical": null,
+  "aoVivo": {
+    "id": "RZzNAaVp7BY",
+    "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆79/85 #42 #halldosconquistadores #lixao"
+  },
+  "aoVivoVertical": {
+    "id": "mAk20gUevwQ",
+    "titulo": "📱 VERTICAL | Raiden Densetsu: Raiden Trad 🏆 79/85 #42 | #HallDosConquistadores #Lixao"
+  },
   "proxima": {
     "id": "RZzNAaVp7BY",
     "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆79/85 #42 #halldosconquistadores #lixao",
@@ -294,7 +300,7 @@
     "inicio": "2026-12-09T00:30:00Z"
   },
   "placar": {
-    "atualizado": "2026-12-08T14:57:47.791Z",
+    "atualizado": "2026-12-09T01:06:09.640Z",
     "consoles": [
       {
         "nome": "PlayStation",
