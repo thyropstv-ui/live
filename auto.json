@@ -1,20 +1,20 @@
 {
-  "atualizado": "2026-12-10T04:44:28.714Z",
+  "atualizado": "2026-12-10T20:22:38.973Z",
   "guia": {
     "playlists": [
+      {
+        "pid": "PLSSy3oK-pcNU",
+        "nome": "Raiden Densetsu: Raiden Trad - Hall Dos Conquistadores",
+        "url": "https://www.youtube.com/playlist?list=PLSSy3oK-pcNU",
+        "console": "",
+        "descricao": "50 vídeos"
+      },
       {
         "pid": "PLBFlGjjqy-s0",
         "nome": "Guia de Conquistas - Crash Team Racing (CTR)",
         "url": "https://www.youtube.com/playlist?list=PLBFlGjjqy-s0",
         "console": "",
         "descricao": "50 vídeos"
-      },
-      {
-        "pid": "PLSSy3oK-pcNU",
-        "nome": "Raiden Densetsu: Raiden Trad - Hall Dos Conquistadores",
-        "url": "https://www.youtube.com/playlist?list=PLSSy3oK-pcNU",
-        "console": "",
-        "descricao": "49 vídeos"
       },
       {
         "pid": "PLCebeJpWeQPA",
@@ -152,6 +152,13 @@
         "descricao": "2 vídeos"
       },
       {
+        "pid": "PLTWSAUPEIGhE",
+        "nome": "Penguin Land - Master System",
+        "url": "https://www.youtube.com/playlist?list=PLTWSAUPEIGhE",
+        "console": "Master System",
+        "descricao": "1 vídeo"
+      },
+      {
         "pid": "PLZOiGEbvdUTs",
         "nome": "Battle Blaze",
         "url": "https://www.youtube.com/playlist?list=PLZOiGEbvdUTs",
@@ -283,10 +290,18 @@
   },
   "aoVivo": null,
   "aoVivoVertical": null,
-  "proxima": null,
-  "proximaVertical": null,
+  "proxima": {
+    "id": "TdJ-iWXNlfk",
+    "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆81/85 #44 #halldosconquistadores #lixao",
+    "inicio": "2026-12-11T00:30:00Z"
+  },
+  "proximaVertical": {
+    "id": "dVjBX84U9ow",
+    "titulo": "📱 VERTICAL | Raiden Densetsu: Raiden Trad 🏆 81/85 #44 | #HallDosConquistadores #Lixao",
+    "inicio": "2026-12-11T00:30:00Z"
+  },
   "placar": {
-    "atualizado": "2026-12-10T04:44:28.713Z",
+    "atualizado": "2026-12-10T20:22:38.972Z",
     "consoles": [
       {
         "nome": "PlayStation",
