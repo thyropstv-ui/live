@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-09T13:46:41.993Z",
+  "atualizado": "2026-12-10T04:44:28.714Z",
   "guia": {
     "playlists": [
       {
@@ -14,7 +14,7 @@
         "nome": "Raiden Densetsu: Raiden Trad - Hall Dos Conquistadores",
         "url": "https://www.youtube.com/playlist?list=PLSSy3oK-pcNU",
         "console": "",
-        "descricao": "48 vídeos"
+        "descricao": "49 vídeos"
       },
       {
         "pid": "PLCebeJpWeQPA",
@@ -268,16 +268,16 @@
     "console": ""
   },
   "gameplayAtual": {
-    "id": "RZzNAaVp7BY",
-    "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆79/85 #42 #halldosconquistadores #lixao",
-    "data": "2026-12-09T03:06:19Z",
+    "id": "lgcOhWM_kAw",
+    "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆80/85 #43 #halldosconquistadores #lixao",
+    "data": "2026-12-10T02:39:52Z",
     "playlist": "lives do canal",
     "jogo": {
       "id": 114,
       "titulo": "Raiden Densetsu: Raiden Trad",
       "console": "Genesis/Mega Drive",
       "imagem": "https://media.retroachievements.org/Images/064550.png",
-      "ganhas": 80,
+      "ganhas": 81,
       "conquistas": 85
     }
   },
@@ -286,7 +286,7 @@
   "proxima": null,
   "proximaVertical": null,
   "placar": {
-    "atualizado": "2026-12-09T13:46:41.993Z",
+    "atualizado": "2026-12-10T04:44:28.713Z",
     "consoles": [
       {
         "nome": "PlayStation",
@@ -322,7 +322,7 @@
         "zerados": 7,
         "emLive": 5,
         "emAndamento": 1,
-        "tempoSeg": 651895
+        "tempoSeg": 659880
       },
       {
         "nome": "Nintendo 64",
@@ -413,13 +413,13 @@
         "console": "Genesis/Mega Drive",
         "imagem": "https://media.retroachievements.org/Images/064550.png",
         "conquistas": 85,
-        "ganhas": 80,
-        "pct": 94,
+        "ganhas": 81,
+        "pct": 95,
         "platinado": false,
         "zerado": false,
-        "data": "2026-12-09T02:56:21+00:00",
+        "data": "2026-12-10T02:25:43+00:00",
         "emLive": true,
-        "tempoSeg": 348771
+        "tempoSeg": 356756
       },
       {
         "id": 22873,
@@ -1630,6 +1630,19 @@
   },
   "conquistas": [
     {
+      "id": 312094,
+      "titulo": "Aerobatics",
+      "descricao": "Accumulate at least 2 000 000 score in one session [Normal or above]",
+      "pontos": 10,
+      "imagem": "https://media.retroachievements.org/Badge/345299.png",
+      "jogo": "Raiden Densetsu: Raiden Trad",
+      "jogoId": 114,
+      "console": "Genesis/Mega Drive",
+      "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
+      "data": "2026-12-10T02:25:43Z",
+      "hardcore": true
+    },
+    {
       "id": 312095,
       "titulo": "1CC",
       "descricao": "Complete entire game without using Continue [Normal or above]",
@@ -1718,19 +1731,6 @@
       "console": "Genesis/Mega Drive",
       "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
       "data": "2026-12-02T02:08:22Z",
-      "hardcore": true
-    },
-    {
-      "id": 312070,
-      "titulo": "Be Merciful VII",
-      "descricao": "Complete Stage 7 don't shotting or dropped bombs during Boss fight",
-      "pontos": 25,
-      "imagem": "https://media.retroachievements.org/Badge/345275.png",
-      "jogo": "Raiden Densetsu: Raiden Trad",
-      "jogoId": 114,
-      "console": "Genesis/Mega Drive",
-      "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
-      "data": "2026-12-02T01:38:48Z",
       "hardcore": true
     }
   ]
