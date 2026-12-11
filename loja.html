@@ -3,210 +3,93 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Loja - Thyrops Live</title>
+<title>Loja | Thyrops Live</title>
+<meta name="description" content="Junte Thyros conversando no chat e gaste com memes, vozes e troca de voz na live.">
+<meta name="theme-color" content="#050718">
+<link rel="icon" href="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<script src="tema.js"></script>
+<link rel="stylesheet" href="tema.css">
+<link rel="stylesheet" href="site.css">
 <style>
-  :root {
-    --bg: #07071a;
-    --panel: #0d0d2b;
-    --panel-2: #12123a;
-    --line: rgba(139, 92, 246, .38);
-    --purple: #a855f7;
-    --blue: #3b82f6;
-    --text: #e8e8ff;
-    --muted: #9c9cc9;
-    --grad: linear-gradient(90deg, var(--purple), var(--blue));
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    background: radial-gradient(1200px 500px at 85% -10%, rgba(99, 60, 220, .22), transparent 60%), var(--bg);
-    color: var(--text);
-    font-family: "Barlow", system-ui, sans-serif;
-    font-size: 16px;
-    line-height: 1.55;
-  }
-  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+/* Só o que a Loja precisa a mais; o resto vem do tema.css e do site.css, igual ao Início. */
+.lj-ganhos{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:14px}
+.lj-ganhos li{display:grid;grid-template-columns:70px minmax(0,1fr);gap:14px;align-items:center}
+.lj-ganhos .n{font:700 46px/1 var(--titulos);text-align:center;color:var(--texto);text-shadow:0 0 18px rgba(166,77,255,.55)}
+.lj-ganhos b{display:block;font:600 19px/1.15 var(--titulos);letter-spacing:.04em;text-transform:uppercase}
+.lj-ganhos span{display:block;margin-top:2px;color:var(--mudo);font-size:14.5px}
 
-  /* ---------- topo (igual ao resto do site: troque pelo seu cabeçalho) ---------- */
-  header.top { padding: 22px 0 0; }
-  header.top .wrap { display: flex; align-items: center; gap: 24px; }
-  .brand { font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 30px; letter-spacing: .02em;
-           font-style: italic; text-decoration: none; color: #fff; white-space: nowrap; }
-  .brand b { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
-  nav.tabs { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; }
-  nav.tabs::-webkit-scrollbar { display: none; }
-  nav.tabs a {
-    font-family: "Barlow Condensed", sans-serif; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
-    font-size: 15px; color: #8d8dc4; text-decoration: none; background: var(--panel-2);
-    padding: 10px 18px; white-space: nowrap; border-radius: 6px;
-  }
-  nav.tabs a:hover { color: #fff; }
-  nav.tabs a.on { background: var(--grad); color: #fff; }
-  .rule { height: 1px; margin-top: 18px; background: linear-gradient(90deg, var(--purple), transparent 75%); }
-
-  /* ---------- conteúdo ---------- */
-  h1 { font-family: "Barlow Condensed", sans-serif; font-size: 40px; line-height: 1.1; margin: 36px 0 8px; letter-spacing: .01em; }
-  h1 span { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
-  .lead { color: var(--muted); margin: 0 0 8px; max-width: 60ch; }
-  h2 { font-family: "Barlow Condensed", sans-serif; font-size: 22px; letter-spacing: .06em; text-transform: uppercase;
-       margin: 40px 0 14px; display: flex; align-items: center; gap: 12px; }
-  h2::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--line), transparent); }
-
-  .grid { display: grid; gap: 16px; grid-template-columns: repeat(3, 1fr); }
-  .card {
-    position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
-    padding: 22px 22px 20px; display: flex; flex-direction: column; gap: 10px;
-  }
-  .card::before { content: ""; position: absolute; left: 22px; right: 22px; top: -1px; height: 2px; background: var(--grad); border-radius: 2px; }
-  .card h3 { font-family: "Barlow Condensed", sans-serif; font-size: 22px; margin: 0; letter-spacing: .02em; }
-  .card p { margin: 0; color: #c9c9ec; }
-  .card .push { margin-top: auto; padding-top: 6px; }
-
-  /* tiles de ganhos */
-  .tile .big { font-family: "Barlow Condensed", sans-serif; font-size: 52px; line-height: 1; font-weight: 700;
-               background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
-  .tile .big small { font-size: 20px; letter-spacing: .04em; margin-left: 6px; }
-  .tile .what { font-weight: 600; color: #fff; }
-  .tile .hint { color: var(--muted); font-size: 14.5px; }
-
-  /* comandos */
-  .chip {
-    display: inline-block; align-self: flex-start; cursor: pointer; font: inherit;
-    font-family: "Barlow Condensed", sans-serif; font-weight: 600; font-size: 17px; letter-spacing: .03em;
-    color: #d9b8ff; background: rgba(168, 85, 247, .12); border: 1px solid rgba(168, 85, 247, .6);
-    border-radius: 999px; padding: 4px 14px;
-    transition: background .15s, color .15s;
-  }
-  .chip:hover { background: rgba(168, 85, 247, .26); color: #fff; }
-  .chip.ok { background: #1c8a54; border-color: #1c8a54; color: #fff; }
-  .chip:focus-visible, .btn:focus-visible, nav.tabs a:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
-  .ex { color: var(--muted); font-size: 14.5px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-
-  .btn {
-    display: inline-block; text-decoration: none; font-family: "Barlow Condensed", sans-serif; font-weight: 700;
-    letter-spacing: .1em; text-transform: uppercase; font-size: 15px; color: #fff;
-    background: var(--panel-2); border: 1px solid var(--line); border-radius: 8px; padding: 10px 18px;
-    transition: background .15s, border-color .15s;
-  }
-  .btn:hover { background: var(--grad); border-color: transparent; }
-
-  .note { margin: 32px 0 56px; color: var(--muted); font-size: 15px; }
-  .hint-copy { color: var(--muted); font-size: 14.5px; margin: -4px 0 14px; }
-
-  @media (max-width: 860px) {
-    .grid { grid-template-columns: 1fr; }
-    header.top .wrap { flex-direction: column; align-items: flex-start; gap: 14px; }
-    nav.tabs { max-width: 100%; }
-    h1 { font-size: 34px; }
-  }
+.lj-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:14px;align-items:stretch}
+.lj-card .hud-in{display:flex;flex-direction:column;align-items:flex-start;gap:10px;height:100%}
+.lj-card p{margin:0;color:var(--mudo);font-size:14.5px}
+.lj-card p b{color:var(--texto)}
+.lj-dica{margin:10px 0 0;color:var(--mudo);font-size:14.5px}
+.lj-nota{margin:18px 0 0;color:var(--mudo);font-size:14.5px}
+.lj-main-gap{margin-top:8px}
 </style>
 </head>
-<body>
+<body data-pagina="loja.html">
+<div class="pagina">
+  <header id="topo"></header>
+  <main>
+    <section class="heroi">
+      <div class="hud"><div class="hud-in pad">
+        <div class="rotulo">Loja</div>
+        <h1>Junte Thyros e gaste na live</h1>
+        <p>Converse no chat, junte Thyros e gaste com memes, vozes e troca de voz. O saldo é um só, vale na Twitch, na Kick e no YouTube.</p>
+        <div class="canais" id="canais" style="justify-content:flex-start;margin:14px 0 0"></div>
+      </div></div>
+      <div class="hud prox"><div class="hud-in">
+        <div class="rotulo">Como ganhar Thyros</div>
+        <ul class="lj-ganhos">
+          <li><div class="n">2</div><div><b>por mensagem no chat</b><span>No máximo uma vez a cada 30 segundos.</span></div></li>
+          <li><div class="n">5</div><div><b>a cada 5 minutos</b><span>Para quem falou no chat nos últimos 10 minutos.</span></div></li>
+          <li><div class="n">1</div><div><b>saldo em todas as lives</b><span>Twitch, Kick e YouTube, juntos com o !vincular.</span></div></li>
+        </ul>
+      </div></div>
+    </section>
 
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="index.html">THYROPS <b>LIVE</b></a>
-    <nav class="tabs" aria-label="Principal">
-      <a href="index.html">Início</a>
-      <a href="placar.html">Placar</a>
-      <a href="jogos.html">Jogos</a>
-      <a href="guia.html">Guia</a>
-      <a href="agenda.html">Agenda</a>
-      <a href="vozes.html">Vozes</a>
-      <a href="troca-de-voz.html">Troca de voz</a>
-      <a href="memes.html">Memes</a>
-      <a class="on" href="loja.html" aria-current="page">Loja</a>
-    </nav>
-  </div>
-  <div class="wrap"><div class="rule"></div></div>
-</header>
+    <section class="lj-main-gap">
+      <div class="titulo"><h2>Comandos</h2></div>
+      <p class="lj-dica">Clique em um comando para copiar.</p>
+      <div class="lj-grid">
+        <article class="lj-card hud"><div class="hud-in pad">
+          <a class="botao botao--sec" href="#" role="button" data-copy="!pontos">!pontos</a>
+          <p>Mostra quantos Thyros você tem.</p>
+        </div></article>
+        <article class="lj-card hud"><div class="hud-in pad">
+          <a class="botao botao--sec" href="#" role="button" data-copy="!doar @usuario quantidade">!doar @usuario quantidade</a>
+          <p>Doa parte dos seus Thyros para outra pessoa do chat.</p>
+        </div></article>
+        <article class="lj-card hud"><div class="hud-in pad">
+          <a class="botao botao--sec" href="#" role="button" data-copy="!vincular">!vincular</a>
+          <p>Gera um código de 6 caracteres, válido por 2 minutos. Em outra plataforma, digite <b>!vincular CÓDIGO</b>: as contas viram uma só e os saldos são somados.</p>
+        </div></article>
+      </div>
+    </section>
 
-<main class="wrap">
-  <h1>Junte <span>Thyrops</span> e gaste na live</h1>
-  <p class="lead">Converse no chat, junte Thyrops e use com memes, vozes e troca de voz.</p>
-
-  <h2>Como ganhar Thyrops</h2>
-  <div class="grid">
-    <div class="card tile">
-      <div class="big">2<small>THYROPS</small></div>
-      <div class="what">por mensagem no chat</div>
-      <div class="hint">No máximo uma vez a cada 30 segundos.</div>
+    <div class="titulo"><h2>Onde gastar</h2></div>
+    <div class="atalhos" id="atalhos">
+      <a class="atalho hud" href="memes.html"><div class="hud-in pad"><b>Memes</b><span>Digite o comando do meme no chat, como !aiai. O preço em Thyros está na página.</span></div></a>
+      <a class="atalho hud" href="vozes.html"><div class="hud-in pad"><b>Vozes</b><span>Escolha uma voz e escreva o texto: o chat ouve a frase na voz escolhida.</span></div></a>
+      <a class="atalho hud" href="trocavoz.html"><div class="hud-in pad"><b>Troca de voz</b><span>Mude a voz do streamer por 2 minutos.</span></div></a>
     </div>
-    <div class="card tile">
-      <div class="big">5<small>THYROPS</small></div>
-      <div class="what">a cada 5 minutos</div>
-      <div class="hint">Para quem falou no chat nos últimos 10 minutos.</div>
-    </div>
-    <div class="card tile">
-      <div class="big" style="font-size:34px;padding-top:10px">1 SALDO</div>
-      <div class="what">Twitch, Kick e YouTube</div>
-      <div class="hint">Use <button class="chip" data-copy="!vincular" type="button">!vincular</button> para juntar tudo.</div>
-    </div>
-  </div>
-
-  <h2>Comandos</h2>
-  <p class="hint-copy">Clique em um comando para copiar.</p>
-  <div class="grid">
-    <div class="card">
-      <button class="chip" data-copy="!pontos" type="button">!pontos</button>
-      <p>Mostra quantos Thyrops você tem.</p>
-    </div>
-    <div class="card">
-      <button class="chip" data-copy="!doar @usuario quantidade" type="button">!doar @usuario quantidade</button>
-      <p>Doa parte dos seus Thyrops para outra pessoa do chat.</p>
-    </div>
-    <div class="card">
-      <button class="chip" data-copy="!vincular" type="button">!vincular</button>
-      <p>Gera um código de 6 caracteres, válido por 2 minutos. Em outra plataforma, digite <b>!vincular CÓDIGO</b>: as contas viram uma só e os saldos são somados.</p>
-    </div>
-  </div>
-
-  <h2>Onde gastar</h2>
-  <div class="grid">
-    <div class="card">
-      <h3>Memes</h3>
-      <p>Digite o comando do meme no chat e ele toca na live. O preço de cada meme em Thyrops está na página de memes.</p>
-      <div class="ex">Exemplo: <button class="chip" data-copy="!aiai" type="button">!aiai</button></div>
-      <div class="push"><a class="btn" href="memes.html">Ver memes e preços</a></div>
-    </div>
-    <div class="card">
-      <h3>Vozes</h3>
-      <p>Escolha uma voz da lista e escreva o texto: o chat ouve a frase na voz escolhida.</p>
-      <div class="push"><a class="btn" href="vozes.html">Ver vozes</a></div>
-    </div>
-    <div class="card">
-      <h3>Troca de voz</h3>
-      <p>Troque a voz do narrador da live por outra. Veja como funciona e quais opções existem.</p>
-      <div class="push"><a class="btn" href="troca-de-voz.html">Ver troca de voz</a></div>
-    </div>
-  </div>
-
-  <p class="note">Se faltar saldo, o meme não toca e nenhum Thyrops é descontado.</p>
-</main>
-
+    <p class="lj-nota">Se faltar saldo, o meme não toca e nenhum Thyros é descontado.</p>
+  </main>
+  <footer id="rodape"></footer>
+</div>
+<script src="site.js"></script>
 <script>
-  document.querySelectorAll('[data-copy]').forEach(function (el) {
-    el.addEventListener('click', function () {
-      var txt = el.getAttribute('data-copy');
-      var done = function () {
-        var old = el.textContent;
-        el.textContent = 'Copiado!';
-        el.classList.add('ok');
-        setTimeout(function () { el.textContent = old; el.classList.remove('ok'); }, 1100);
-      };
-      try {
-        navigator.clipboard.writeText(txt).then(done, done);
-      } catch (e) {
-        var t = document.createElement('textarea');
-        t.value = txt; document.body.appendChild(t); t.select();
-        try { document.execCommand('copy'); } catch (e2) {}
-        document.body.removeChild(t); done();
-      }
-    });
+qs("#canais").innerHTML = botoesCanais(["twitch", "kick", "youtube"]);
+qsa("[data-copy]").forEach(function (a) {
+  a.addEventListener("click", async function (e) {
+    e.preventDefault();
+    const t = a.getAttribute("data-copy");
+    toast((await copiar(t)) ? "Copiado: " + t : "Não consegui copiar");
   });
+});
 </script>
 </body>
 </html>
