@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loja de pontos | Thyrops Live</title>
+<meta name="description" content="Como ganhar e gastar pontos no chat: memes, vozes e troca de voz.">
+<meta name="theme-color" content="#050718">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<script src="tema.js"></script>
+<link rel="stylesheet" href="tema.css">
+<link rel="stylesheet" href="site.css">
+<style>
+  .loja-grade{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin:14px 0 22px}
+  .loja-grade h2,.loja-sec h2{margin:0 0 8px;font:700 1.25rem "Barlow Condensed",sans-serif;letter-spacing:.03em}
+  .loja-grade p,.loja-sec p,.loja-sec li{margin:6px 0;line-height:1.5}
+  .loja-sec{margin:22px 0}
+  .cmd-lj{display:inline-block;padding:2px 8px;border-radius:8px;border:1px solid currentColor;font:600 .95rem "Barlow Condensed",sans-serif;letter-spacing:.03em;color:var(--acento,#b388ff);cursor:pointer;background:transparent}
+  .loja-sec ul{padding-left:18px;margin:6px 0}
+  .loja-nota{opacity:.75;font-size:.9rem}
+  .loja-atalhos{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+</style>
+</head>
+<body data-pagina="loja.html">
+<div class="pagina">
+  <header id="topo"></header>
+  <main>
+    <p class="intro">Converse no chat, junte pontos e gaste com memes, vozes e troca de voz na live. Clique em um comando para copiar.</p>
+
+    <section class="loja-sec">
+      <div class="hud"><div class="hud-in">
+        <h2>Como ganhar pontos</h2>
+        <ul>
+          <li><b>2 pontos</b> por mensagem no chat (no máximo uma vez a cada 30 segundos).</li>
+          <li><b>5 pontos</b> a cada 5 minutos para quem falou no chat nos últimos 10 minutos.</li>
+          <li>Vale na <b>Twitch, Kick e YouTube</b>. Com o <span class="cmd-lj" data-c="!vincular">!vincular</span> você junta tudo num saldo só.</li>
+        </ul>
+      </div></div>
+    </section>
+
+    <section class="loja-sec">
+      <h2>Comandos</h2>
+      <div class="loja-grade" id="cmds"></div>
+    </section>
+
+    <section class="loja-sec">
+      <h2>Onde gastar</h2>
+      <div class="loja-grade">
+        <div class="hud"><div class="hud-in">
+          <h2>Memes</h2>
+          <p>Digite o comando do meme no chat e ele toca na live. Cada meme tem um preço em pontos, que aparece na página de memes.</p>
+          <p>Exemplo: <span class="cmd-lj" data-c="!comprar aiai">!comprar aiai</span></p>
+          <div class="loja-atalhos"><a class="botao botao--sec" href="memes.html">Ver memes e preços</a></div>
+        </div></div>
+        <div class="hud"><div class="hud-in">
+          <h2>Vozes</h2>
+          <p>Escolha uma voz da lista e escreva o texto: o chat vai ouvir a frase na voz escolhida.</p>
+          <p>Exemplo: <span class="cmd-lj" data-c="!comprar voz Olá, pessoal!">!comprar voz Olá, pessoal!</span></p>
+          <div class="loja-atalhos"><a class="botao botao--sec" href="vozes.html">Ver vozes</a></div>
+        </div></div>
+        <div class="hud"><div class="hud-in">
+          <h2>Troca de voz</h2>
+          <p>Troque a voz do narrador da live por outra. Confira como funciona e quais opções existem na página de troca de voz.</p>
+          <div class="loja-atalhos"><a class="botao botao--sec" href="trocavoz.html">Ver troca de voz</a></div>
+        </div></div>
+      </div>
+      <p class="loja-nota">Para ver todos os itens e preços atuais, digite <span class="cmd-lj" data-c="!loja">!loja</span> no chat. Se faltar saldo, a compra não é feita e nenhum ponto é descontado.</p>
+    </section>
+  </main>
+  <footer id="rodape"></footer>
+</div>
+<script src="site.js"></script>
+<script>
+/* Nomes dos comandos num lugar só: se mudar no Streamer.bot, ajuste aqui. */
+const COMANDOS=[
+  {c:"!pontuação",d:"Mostra o seu saldo de pontos."},
+  {c:"!doar @usuario quantidade",copia:"!doar @",d:"Doa parte dos seus pontos para outra pessoa do chat."},
+  {c:"!vincular",d:"Gera um código de 6 caracteres, válido por 2 minutos. Em outra plataforma, digite !vincular CÓDIGO. As contas viram uma só e os saldos são somados."},
+  {c:"!loja",d:"Lista o que dá para comprar e quanto custa."},
+  {c:"!comprar item",copia:"!comprar ",d:"Compra um item da loja, como um meme ou uma voz."}
+];
+const raiz=qs("#cmds");
+COMANDOS.forEach(x=>{
+  const el=document.createElement("div");el.className="hud";
+  el.innerHTML='<div class="hud-in"><button type="button" class="cmd-lj"></button><p></p></div>';
+  const b=qs("button",el);b.textContent=x.c;b.title="Copiar";
+  qs("p",el).textContent=x.d;
+  b.onclick=async()=>toast((await copiar(x.copia||x.c.split(" ")[0]+" "))?"Copiado "+x.c.split(" ")[0]:"Não foi possível copiar");
+  raiz.appendChild(el);
+});
+qsa(".cmd-lj[data-c]").forEach(b=>b.onclick=async()=>toast((await copiar(b.dataset.c))?"Copiado "+b.dataset.c:"Não foi possível copiar"));
+</script>
+</body>
+</html>

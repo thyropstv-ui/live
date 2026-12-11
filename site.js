@@ -8,6 +8,7 @@ const PAGINAS = [
   ["vozes.html", "Vozes"],
   ["trocavoz.html", "Troca de voz"],
   ["memes.html", "Memes"],
+  ["loja.html", "Loja"],
 ];
 
 const CANAIS = {
