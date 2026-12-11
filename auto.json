@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-10T20:22:38.973Z",
+  "atualizado": "2026-12-11T10:41:00.558Z",
   "guia": {
     "playlists": [
       {
@@ -275,33 +275,22 @@
     "console": ""
   },
   "gameplayAtual": {
-    "id": "lgcOhWM_kAw",
-    "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆80/85 #43 #halldosconquistadores #lixao",
-    "data": "2026-12-10T02:39:52Z",
+    "id": "hZa2pi4cdIY",
+    "titulo": "Penguin Land (Master System) | LIVE🏆0/32 #halldosconquistadores #filhosdooutropinguim",
+    "data": "2026-12-11T02:43:25Z",
     "playlist": "lives do canal",
-    "jogo": {
-      "id": 114,
-      "titulo": "Raiden Densetsu: Raiden Trad",
-      "console": "Genesis/Mega Drive",
-      "imagem": "https://media.retroachievements.org/Images/064550.png",
-      "ganhas": 81,
-      "conquistas": 85
-    }
+    "jogo": null
   },
   "aoVivo": null,
   "aoVivoVertical": null,
   "proxima": {
-    "id": "TdJ-iWXNlfk",
-    "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆81/85 #44 #halldosconquistadores #lixao",
-    "inicio": "2026-12-11T00:30:00Z"
+    "id": "hZa2pi4cdIY",
+    "titulo": "Penguin Land (Master System) | LIVE🏆0/32 #halldosconquistadores #filhosdooutropinguim",
+    "inicio": "2026-12-16T00:30:00Z"
   },
-  "proximaVertical": {
-    "id": "dVjBX84U9ow",
-    "titulo": "📱 VERTICAL | Raiden Densetsu: Raiden Trad 🏆 81/85 #44 | #HallDosConquistadores #Lixao",
-    "inicio": "2026-12-11T00:30:00Z"
-  },
+  "proximaVertical": null,
   "placar": {
-    "atualizado": "2026-12-10T20:22:38.972Z",
+    "atualizado": "2026-12-11T10:41:00.557Z",
     "consoles": [
       {
         "nome": "PlayStation",
@@ -337,7 +326,7 @@
         "zerados": 7,
         "emLive": 5,
         "emAndamento": 1,
-        "tempoSeg": 659880
+        "tempoSeg": 664479
       },
       {
         "nome": "Nintendo 64",
@@ -428,13 +417,13 @@
         "console": "Genesis/Mega Drive",
         "imagem": "https://media.retroachievements.org/Images/064550.png",
         "conquistas": 85,
-        "ganhas": 81,
-        "pct": 95,
+        "ganhas": 82,
+        "pct": 96,
         "platinado": false,
         "zerado": false,
-        "data": "2026-12-10T02:25:43+00:00",
+        "data": "2026-12-11T01:44:02+00:00",
         "emLive": true,
-        "tempoSeg": 356756
+        "tempoSeg": 361355
       },
       {
         "id": 22873,
@@ -1645,6 +1634,19 @@
   },
   "conquistas": [
     {
+      "id": 312096,
+      "titulo": "Ace of Space",
+      "descricao": "Complete entire game without dying [Normal or above]",
+      "pontos": 50,
+      "imagem": "https://media.retroachievements.org/Badge/345301.png",
+      "jogo": "Raiden Densetsu: Raiden Trad",
+      "jogoId": 114,
+      "console": "Genesis/Mega Drive",
+      "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
+      "data": "2026-12-11T01:44:02Z",
+      "hardcore": true
+    },
+    {
       "id": 312094,
       "titulo": "Aerobatics",
       "descricao": "Accumulate at least 2 000 000 score in one session [Normal or above]",
@@ -1733,19 +1735,6 @@
       "console": "Genesis/Mega Drive",
       "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
       "data": "2026-12-02T03:19:08Z",
-      "hardcore": true
-    },
-    {
-      "id": 312078,
-      "titulo": "Be Merciful VIII",
-      "descricao": "Complete Stage 8 don't shotting or dropped bombs during Boss fight",
-      "pontos": 50,
-      "imagem": "https://media.retroachievements.org/Badge/345283.png",
-      "jogo": "Raiden Densetsu: Raiden Trad",
-      "jogoId": 114,
-      "console": "Genesis/Mega Drive",
-      "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
-      "data": "2026-12-02T02:08:22Z",
       "hardcore": true
     }
   ]
