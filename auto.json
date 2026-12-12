@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-12T03:48:56.300Z",
+  "atualizado": "2026-12-12T19:00:18.750Z",
   "guia": {
     "playlists": [
       {
@@ -121,7 +121,7 @@
         "nome": "Penguin Land - Master System",
         "url": "https://www.youtube.com/playlist?list=PLTWSAUPEIGhE",
         "console": "Master System",
-        "descricao": "2 vídeos"
+        "descricao": "3 vídeos"
       },
       {
         "pid": "PLKFr46Qx98DY",
@@ -275,25 +275,31 @@
     "console": ""
   },
   "gameplayAtual": {
-    "id": "quqxIwXUiwM",
-    "titulo": "Penguin Land (MS) | LIVE🏆00/32 #02 #halldosconquistadores #filhosdooutropinguim",
-    "data": "2026-12-12T02:27:28Z",
-    "playlist": "lives do canal",
+    "id": "cHFg5pkuy6k",
+    "titulo": "Penguin Land (MS) | LIVE🏆01/32 #03 #halldosconquistadores #filhosdooutropinguim",
+    "data": "2026-12-12T19:00:18.746Z",
+    "playlist": "ao vivo",
     "jogo": {
       "id": 10323,
       "titulo": "Penguin Land",
       "console": "Master System",
       "imagem": "https://media.retroachievements.org/Images/125032.png",
-      "ganhas": 1,
+      "ganhas": 2,
       "conquistas": 32
     }
   },
-  "aoVivo": null,
-  "aoVivoVertical": null,
+  "aoVivo": {
+    "id": "cHFg5pkuy6k",
+    "titulo": "Penguin Land (MS) | LIVE🏆01/32 #03 #halldosconquistadores #filhosdooutropinguim"
+  },
+  "aoVivoVertical": {
+    "id": "UwaBCmjurG0",
+    "titulo": "📱 VERTICAL | Penguin Land (MS) | LIVE🏆01/32 #03 #halldosconquistadores #filhosdooutropinguim"
+  },
   "proxima": null,
   "proximaVertical": null,
   "placar": {
-    "atualizado": "2026-12-12T03:48:56.299Z",
+    "atualizado": "2026-12-12T19:00:18.750Z",
     "consoles": [
       {
         "nome": "PlayStation",
@@ -356,7 +362,7 @@
         "zerados": 1,
         "emLive": 1,
         "emAndamento": 1,
-        "tempoSeg": 21185
+        "tempoSeg": 24148
       },
       {
         "nome": "Dreamcast",
@@ -420,13 +426,13 @@
         "console": "Master System",
         "imagem": "https://media.retroachievements.org/Images/125032.png",
         "conquistas": 32,
-        "ganhas": 1,
-        "pct": 3,
+        "ganhas": 2,
+        "pct": 6,
         "platinado": false,
         "zerado": false,
-        "data": "2026-12-12T01:48:41+00:00",
+        "data": "2026-12-12T18:58:44+00:00",
         "emLive": true,
-        "tempoSeg": 6955
+        "tempoSeg": 9918
       },
       {
         "id": 114,
@@ -1651,6 +1657,19 @@
   },
   "conquistas": [
     {
+      "id": 572686,
+      "titulo": "Get Out of Here Tormented Soul",
+      "descricao": "Find a Ghost in any round",
+      "pontos": 3,
+      "imagem": "https://media.retroachievements.org/Badge/671046.png",
+      "jogo": "Penguin Land",
+      "jogoId": 10323,
+      "console": "Master System",
+      "jogoImagem": "https://media.retroachievements.org/Images/125032.png",
+      "data": "2026-12-12T18:58:44Z",
+      "hardcore": true
+    },
+    {
       "id": 586415,
       "titulo": "Heavy Feet",
       "descricao": "Complete round 1 without jumping and with 70 seconds or more left on the clock",
@@ -1739,19 +1758,6 @@
       "console": "Genesis/Mega Drive",
       "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
       "data": "2026-12-04T02:30:21Z",
-      "hardcore": true
-    },
-    {
-      "id": 312076,
-      "titulo": "Minimalist VIII",
-      "descricao": "Complete Stage 8 without upgrades",
-      "pontos": 25,
-      "imagem": "https://media.retroachievements.org/Badge/345281.png",
-      "jogo": "Raiden Densetsu: Raiden Trad",
-      "jogoId": 114,
-      "console": "Genesis/Mega Drive",
-      "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
-      "data": "2026-12-03T02:50:11Z",
       "hardcore": true
     }
   ]
