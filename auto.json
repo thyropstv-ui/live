@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-11T10:41:00.558Z",
+  "atualizado": "2026-12-12T03:48:56.300Z",
   "guia": {
     "playlists": [
       {
@@ -117,6 +117,13 @@
         "descricao": "4 vídeos"
       },
       {
+        "pid": "PLTWSAUPEIGhE",
+        "nome": "Penguin Land - Master System",
+        "url": "https://www.youtube.com/playlist?list=PLTWSAUPEIGhE",
+        "console": "Master System",
+        "descricao": "2 vídeos"
+      },
+      {
         "pid": "PLKFr46Qx98DY",
         "nome": "GON (SNES)",
         "url": "https://www.youtube.com/playlist?list=PLKFr46Qx98DY",
@@ -150,13 +157,6 @@
         "url": "https://www.youtube.com/playlist?list=PLGjzJvMBzF_E",
         "console": "",
         "descricao": "2 vídeos"
-      },
-      {
-        "pid": "PLTWSAUPEIGhE",
-        "nome": "Penguin Land - Master System",
-        "url": "https://www.youtube.com/playlist?list=PLTWSAUPEIGhE",
-        "console": "Master System",
-        "descricao": "1 vídeo"
       },
       {
         "pid": "PLZOiGEbvdUTs",
@@ -275,22 +275,25 @@
     "console": ""
   },
   "gameplayAtual": {
-    "id": "hZa2pi4cdIY",
-    "titulo": "Penguin Land (Master System) | LIVE🏆0/32 #halldosconquistadores #filhosdooutropinguim",
-    "data": "2026-12-11T02:43:25Z",
+    "id": "quqxIwXUiwM",
+    "titulo": "Penguin Land (MS) | LIVE🏆00/32 #02 #halldosconquistadores #filhosdooutropinguim",
+    "data": "2026-12-12T02:27:28Z",
     "playlist": "lives do canal",
-    "jogo": null
+    "jogo": {
+      "id": 10323,
+      "titulo": "Penguin Land",
+      "console": "Master System",
+      "imagem": "https://media.retroachievements.org/Images/125032.png",
+      "ganhas": 1,
+      "conquistas": 32
+    }
   },
   "aoVivo": null,
   "aoVivoVertical": null,
-  "proxima": {
-    "id": "hZa2pi4cdIY",
-    "titulo": "Penguin Land (Master System) | LIVE🏆0/32 #halldosconquistadores #filhosdooutropinguim",
-    "inicio": "2026-12-16T00:30:00Z"
-  },
+  "proxima": null,
   "proximaVertical": null,
   "placar": {
-    "atualizado": "2026-12-11T10:41:00.557Z",
+    "atualizado": "2026-12-12T03:48:56.299Z",
     "consoles": [
       {
         "nome": "PlayStation",
@@ -347,6 +350,15 @@
         "tempoSeg": 116606
       },
       {
+        "nome": "Master System",
+        "sigla": "SMS",
+        "platinados": 1,
+        "zerados": 1,
+        "emLive": 1,
+        "emAndamento": 1,
+        "tempoSeg": 21185
+      },
+      {
         "nome": "Dreamcast",
         "sigla": "DC",
         "platinados": 1,
@@ -354,15 +366,6 @@
         "emLive": 1,
         "emAndamento": 0,
         "tempoSeg": 76859
-      },
-      {
-        "nome": "Master System",
-        "sigla": "SMS",
-        "platinados": 1,
-        "zerados": 1,
-        "emLive": 1,
-        "emAndamento": 0,
-        "tempoSeg": 14230
       },
       {
         "nome": "Nintendo DS",
@@ -411,6 +414,20 @@
       }
     ],
     "jogos": [
+      {
+        "id": 10323,
+        "titulo": "Penguin Land",
+        "console": "Master System",
+        "imagem": "https://media.retroachievements.org/Images/125032.png",
+        "conquistas": 32,
+        "ganhas": 1,
+        "pct": 3,
+        "platinado": false,
+        "zerado": false,
+        "data": "2026-12-12T01:48:41+00:00",
+        "emLive": true,
+        "tempoSeg": 6955
+      },
       {
         "id": 114,
         "titulo": "Raiden Densetsu: Raiden Trad",
@@ -1634,6 +1651,19 @@
   },
   "conquistas": [
     {
+      "id": 586415,
+      "titulo": "Heavy Feet",
+      "descricao": "Complete round 1 without jumping and with 70 seconds or more left on the clock",
+      "pontos": 5,
+      "imagem": "https://media.retroachievements.org/Badge/735846.png",
+      "jogo": "Penguin Land",
+      "jogoId": 10323,
+      "console": "Master System",
+      "jogoImagem": "https://media.retroachievements.org/Images/125032.png",
+      "data": "2026-12-12T01:48:41Z",
+      "hardcore": true
+    },
+    {
       "id": 312096,
       "titulo": "Ace of Space",
       "descricao": "Complete entire game without dying [Normal or above]",
@@ -1722,19 +1752,6 @@
       "console": "Genesis/Mega Drive",
       "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
       "data": "2026-12-03T02:50:11Z",
-      "hardcore": true
-    },
-    {
-      "id": 312057,
-      "titulo": "Floating Continent [Ace]",
-      "descricao": "Complete Stage 6 on Hard difficulty without dying",
-      "pontos": 10,
-      "imagem": "https://media.retroachievements.org/Badge/345262.png",
-      "jogo": "Raiden Densetsu: Raiden Trad",
-      "jogoId": 114,
-      "console": "Genesis/Mega Drive",
-      "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
-      "data": "2026-12-02T03:19:08Z",
       "hardcore": true
     }
   ]
