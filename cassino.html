@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cassino | Thyrops Live</title>
+<meta name="description" content="Roleta, 21 e poker no chat: aposte seus Thyros e tente multiplicar.">
+<meta name="theme-color" content="#050718">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<script src="tema.js"></script>
+<link rel="stylesheet" href="tema.css">
+<link rel="stylesheet" href="site.css">
+<style>
+/* Só o que o Cassino precisa a mais; o resto vem do tema.css e do site.css. */
+.cs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin-top:14px;align-items:stretch}
+.cs-card .hud-in{display:flex;flex-direction:column;align-items:flex-start;gap:10px;height:100%}
+.cs-card p,.cs-card li{margin:0;color:var(--mudo);font-size:14.5px}
+.cs-card p b,.cs-card li b{color:var(--texto)}
+.cs-card ul{margin:0;padding-left:18px;display:grid;gap:4px}
+.cs-card h3{margin:0;font:700 26px/1.05 var(--titulos);letter-spacing:.02em}
+.cs-cmds{display:flex;flex-wrap:wrap;gap:8px}
+.cs-dica{margin:10px 0 0;color:var(--mudo);font-size:14.5px}
+.cs-sec{margin-top:8px}
+
+/* mesa da roleta */
+.mesa{display:grid;grid-template-columns:44px repeat(12,minmax(0,1fr));gap:3px;margin-top:6px;width:100%;max-width:760px}
+.mesa .z{grid-row:1 / span 3;display:grid;place-items:center;background:#0a8f4a;color:#fff;font:700 22px var(--titulos)}
+.mesa .n{display:grid;place-items:center;aspect-ratio:1/1;min-height:30px;color:#fff;font:600 16px var(--titulos)}
+.mesa .v{background:#c0152f}
+.mesa .p{background:#15151f;box-shadow:inset 0 0 0 1px var(--linha)}
+.mesa .grupo{grid-column:span 4;display:grid;place-items:center;padding:6px 0;background:rgba(166,77,255,.16);box-shadow:inset 0 0 0 1px var(--linha);font:600 14px var(--titulos);letter-spacing:.05em;text-transform:uppercase}
+.mesa .vazio{grid-column:1}
+.legenda{display:flex;flex-wrap:wrap;gap:14px;color:var(--mudo);font-size:14px}
+.legenda i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
+
+/* tabelas de pagamento */
+.pag{width:100%;border-collapse:collapse;font-size:14.5px}
+.pag th,.pag td{padding:7px 10px;text-align:left;border-bottom:1px solid var(--linha)}
+.pag th{font:600 14px var(--titulos);letter-spacing:.06em;text-transform:uppercase;color:var(--texto)}
+.pag td{color:var(--mudo)}
+.pag td b{color:var(--texto)}
+.pag td:last-child,.pag th:last-child{text-align:right;white-space:nowrap}
+.rank{counter-reset:r;list-style:none;padding:0!important;display:grid;gap:3px!important}
+.rank li{counter-increment:r;display:flex;gap:10px}
+.rank li::before{content:counter(r);min-width:1.4em;font:700 15px var(--titulos);color:var(--texto)}
+@media (max-width:560px){.mesa{grid-template-columns:34px repeat(12,minmax(0,1fr))}.mesa .n{font-size:12px;min-height:24px}}
+</style>
+</head>
+<body data-pagina="cassino.html">
+<div class="pagina">
+  <header id="topo"></header>
+  <main>
+    <section class="heroi">
+      <div class="hud"><div class="hud-in pad">
+        <div class="rotulo">Cassino</div>
+        <h1>Roleta, 21 e poker no chat</h1>
+        <p>Aposte seus Thyros direto no chat e tente multiplicar o saldo. Vale na Twitch, na Kick e no YouTube, com o mesmo saldo da Loja.</p>
+        <div class="canais" id="canais" style="justify-content:flex-start;margin:14px 0 0"></div>
+      </div></div>
+      <div class="hud prox"><div class="hud-in">
+        <div class="rotulo">Regras gerais</div>
+        <ul class="cs-lista" style="margin:10px 0 0;padding-left:18px;display:grid;gap:6px;color:var(--mudo);font-size:14.5px">
+          <li>As apostas usam os <b style="color:var(--texto)">Thyros</b>. Veja o saldo com <b style="color:var(--texto)">!pontos</b>.</li>
+          <li>Aposta mínima <b style="color:var(--texto)">10</b> e máxima <b style="color:var(--texto)">5000</b> Thyros por aposta.</li>
+          <li>Escreva <b style="color:var(--texto)">tudo</b> no lugar do valor para apostar o máximo que o saldo e o limite permitem.</li>
+          <li>Se faltar saldo, a aposta não é aceita e nada é descontado.</li>
+          <li>O chat mostra o resumo dos jogos com <b style="color:var(--texto)">!cassino</b>.</li>
+        </ul>
+      </div></div>
+    </section>
+
+    <section class="cs-sec" id="roleta">
+      <div class="titulo"><h2>Roleta</h2></div>
+      <div class="cs-grid" style="grid-template-columns:minmax(0,1fr)">
+        <article class="cs-card hud"><div class="hud-in pad">
+          <p>São 36 números mais o zero. Vermelhos, pretos e o zero é <b>verde</b>. Quem aposta primeiro abre a rodada e todo mundo tem <b>30 segundos</b> para entrar. Depois a roleta gira uma vez e paga todas as apostas. Cada pessoa pode fazer até 5 apostas por rodada.</p>
+          <div class="mesa" aria-label="Mesa da roleta" id="mesa"></div>
+          <div class="legenda"><span><i style="background:#c0152f"></i>vermelho</span><span><i style="background:#15151f;box-shadow:inset 0 0 0 1px var(--linha)"></i>preto</span><span><i style="background:#0a8f4a"></i>verde (zero)</span></div>
+          <p><b>Como apostar:</b> <b>!roleta valor aposta</b>, com o valor primeiro.</p>
+          <div class="cs-cmds">
+            <a class="botao botao--sec" href="#" role="button" data-copy="!roleta 100 vermelho">!roleta 100 vermelho</a>
+            <a class="botao botao--sec" href="#" role="button" data-copy="!roleta 50 17">!roleta 50 17</a>
+            <a class="botao botao--sec" href="#" role="button" data-copy="!roleta 200 d2">!roleta 200 d2</a>
+            <a class="botao botao--sec" href="#" role="button" data-copy="!roleta 30 verde">!roleta 30 verde</a>
+          </div>
+        </div></article>
+      </div>
+      <div class="cs-grid">
+        <article class="cs-card hud"><div class="hud-in pad">
+          <h3>Tipos de aposta</h3>
+          <table class="pag">
+            <thead><tr><th>Aposta</th><th>Como escrever</th><th>Paga</th></tr></thead>
+            <tbody>
+              <tr><td><b>Um número</b> (0 a 36)</td><td>17</td><td>35 para 1</td></tr>
+              <tr><td><b>Zero</b> (verde)</td><td>verde</td><td>35 para 1</td></tr>
+              <tr><td><b>Dúzia</b> (um terço)</td><td>d1 (1-12), d2 (13-24), d3 (25-36)</td><td>2 para 1</td></tr>
+              <tr><td><b>Coluna</b></td><td>c1, c2, c3</td><td>2 para 1</td></tr>
+              <tr><td><b>Cor</b></td><td>vermelho, preto</td><td>1 para 1</td></tr>
+              <tr><td><b>Par ou ímpar</b></td><td>par, ímpar</td><td>1 para 1</td></tr>
+              <tr><td><b>Baixo ou alto</b></td><td>baixo (1-18), alto (19-36)</td><td>1 para 1</td></tr>
+            </tbody>
+          </table>
+        </div></article>
+        <article class="cs-card hud"><div class="hud-in pad">
+          <h3>Bom saber</h3>
+          <ul>
+            <li>"Paga 2 para 1" quer dizer que você recebe o dobro do que apostou de lucro, além de ter a aposta de volta.</li>
+            <li>Quando cai o <b>zero</b>, perdem todas as apostas em cor, par, ímpar, baixo, alto, dúzia e coluna. Só quem apostou no zero ganha.</li>
+            <li>As colunas são os números de cada linha da mesa: c1 tem 1, 4, 7 até 34; c2 tem 2, 5, 8 até 35; c3 tem 3, 6, 9 até 36.</li>
+            <li>O resultado sai no chat de todas as plataformas onde houve aposta.</li>
+          </ul>
+        </div></article>
+      </div>
+    </section>
+
+    <section class="cs-sec" id="blackjack">
+      <div class="titulo"><h2>21</h2></div>
+      <div class="cs-grid">
+        <article class="cs-card hud"><div class="hud-in pad">
+          <h3>Como jogar</h3>
+          <p>Você contra o dealer, só vocês dois. Chegue mais perto de 21 do que ele, sem passar. Ás vale 1 ou 11, figuras valem 10.</p>
+          <div class="cs-cmds">
+            <a class="botao botao--sec" href="#" role="button" data-copy="!21 100">!21 100</a>
+            <a class="botao botao--sec" href="#" role="button" data-copy="!carta">!carta</a>
+            <a class="botao botao--sec" href="#" role="button" data-copy="!parar">!parar</a>
+            <a class="botao botao--sec" href="#" role="button" data-copy="!dobrar">!dobrar</a>
+          </div>
+          <ul>
+            <li><b>!21 valor</b> abre a mão e você recebe 2 cartas. O dealer mostra uma.</li>
+            <li><b>!carta</b> pede mais uma carta. Passou de 21, você perde.</li>
+            <li><b>!parar</b> encerra a sua vez. O dealer compra até chegar a 17 e para.</li>
+            <li><b>!dobrar</b> só com as 2 primeiras cartas: dobra a aposta, recebe uma única carta e para.</li>
+          </ul>
+        </div></article>
+        <article class="cs-card hud"><div class="hud-in pad">
+          <h3>Pagamentos</h3>
+          <table class="pag">
+            <thead><tr><th>Resultado</th><th>Paga</th></tr></thead>
+            <tbody>
+              <tr><td><b>Blackjack</b> (21 com as 2 primeiras cartas)</td><td>3 para 2</td></tr>
+              <tr><td><b>Vitória</b></td><td>1 para 1</td></tr>
+              <tr><td><b>Empate</b></td><td>aposta devolvida</td></tr>
+              <tr><td><b>Derrota ou estouro</b></td><td>perde a aposta</td></tr>
+            </tbody>
+          </table>
+          <ul>
+            <li>Se o dealer tiver blackjack, a mão acaba na hora. Se você também tiver, é empate.</li>
+            <li>Não há divisão de pares nem seguro.</li>
+            <li>Cada pessoa joga a sua mão, então várias pessoas podem jogar ao mesmo tempo.</li>
+            <li>Mão parada por 3 minutos é encerrada sozinha como se você tivesse parado.</li>
+          </ul>
+        </div></article>
+      </div>
+    </section>
+
+    <section class="cs-sec" id="poker">
+      <div class="titulo"><h2>Poker Texas Hold'em</h2></div>
+      <div class="cs-grid">
+        <article class="cs-card hud"><div class="hud-in pad">
+          <h3>Como jogar</h3>
+          <p>Texas Hold'em contra a casa. Vocês dois montam a melhor mão de 5 cartas entre as suas 2 cartas e as 5 da mesa. Como o chat é público, a disputa é contra o dealer e não contra outras pessoas.</p>
+          <div class="cs-cmds">
+            <a class="botao botao--sec" href="#" role="button" data-copy="!poker 50">!poker 50</a>
+            <a class="botao botao--sec" href="#" role="button" data-copy="!pagar">!pagar</a>
+            <a class="botao botao--sec" href="#" role="button" data-copy="!desistir">!desistir</a>
+          </div>
+          <ul>
+            <li><b>!poker ante</b> abre a mão. O jogo reserva 3 vezes o ante: o ante e mais 2 vezes para pagar.</li>
+            <li>Você vê as suas 2 cartas e o <b>flop</b> (3 cartas da mesa).</li>
+            <li><b>!pagar</b> segue na mão. Saem o turn e o river e o dealer mostra as cartas.</li>
+            <li><b>!desistir</b> abandona: você perde só o ante e recebe de volta o resto.</li>
+          </ul>
+        </div></article>
+        <article class="cs-card hud"><div class="hud-in pad">
+          <h3>Pagamentos</h3>
+          <p>O dealer <b>qualifica</b> com par de 4 ou melhor.</p>
+          <table class="pag">
+            <thead><tr><th>Situação</th><th>Resultado</th></tr></thead>
+            <tbody>
+              <tr><td>Dealer não qualifica</td><td>ante paga 1 para 1, o pagar volta</td></tr>
+              <tr><td>Você vence</td><td>ante e pagar pagam 1 para 1</td></tr>
+              <tr><td>Empate</td><td>tudo devolvido</td></tr>
+              <tr><td>Dealer vence</td><td>perde ante e pagar</td></tr>
+              <tr><td>Você desiste</td><td>perde só o ante</td></tr>
+            </tbody>
+          </table>
+          <p>Exemplo: ante de 50, você paga e vence. Foram reservados 150 e você recebe 300, lucro de 150.</p>
+          <p>Mão parada por 3 minutos é encerrada sozinha como desistência.</p>
+        </div></article>
+        <article class="cs-card hud"><div class="hud-in pad">
+          <h3>Ranking das mãos</h3>
+          <ul class="rank">
+            <li>Straight flush (royal flush é a maior)</li>
+            <li>Quadra</li>
+            <li>Full house</li>
+            <li>Flush (5 cartas do mesmo naipe)</li>
+            <li>Sequência (5 cartas seguidas, o ás vale alto ou baixo)</li>
+            <li>Trinca</li>
+            <li>Dois pares</li>
+            <li>Par</li>
+            <li>Carta alta</li>
+          </ul>
+        </div></article>
+      </div>
+    </section>
+
+    <p class="cs-dica" style="margin:22px 0 40px">Jogue com moderação: são só Thyros do chat, sem valor fora da live.</p>
+  </main>
+  <footer id="rodape"></footer>
+</div>
+<script src="site.js"></script>
+<script>
+qs("#canais").innerHTML = botoesCanais(["twitch", "kick", "youtube"]);
+
+/* mesa da roleta: 3 linhas (3,6,...,36 / 2,5,...,35 / 1,4,...,34), zero ao lado */
+(function () {
+  const verm = [1, 3, 5, 7, 9, 12, 14, 16, 18, 19, 21, 23, 25, 27, 30, 32, 34, 36];
+  let h = '<div class="z">0</div>';
+  for (let linha = 3; linha >= 1; linha--) {
+    for (let col = 0; col < 12; col++) {
+      const n = col * 3 + linha;
+      h += '<div class="n ' + (verm.indexOf(n) >= 0 ? "v" : "p") + '">' + n + "</div>";
+    }
+  }
+  h += '<div class="vazio"></div><div class="grupo">1ª dúzia</div><div class="grupo">2ª dúzia</div><div class="grupo">3ª dúzia</div>';
+  qs("#mesa").innerHTML = h;
+})();
+
+qsa("[data-copy]").forEach(function (a) {
+  a.addEventListener("click", async function (e) {
+    e.preventDefault();
+    const t = a.getAttribute("data-copy");
+    toast((await copiar(t)) ? "Copiado: " + t : "Não consegui copiar");
+  });
+});
+</script>
+</body>
+</html>
