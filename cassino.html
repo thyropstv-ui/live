@@ -76,7 +76,7 @@
       <div class="titulo"><h2>Roleta</h2></div>
       <div class="cs-grid" style="grid-template-columns:minmax(0,1fr)">
         <article class="cs-card hud"><div class="hud-in pad">
-          <p>São 36 números mais o zero. Vermelhos, pretos e o zero é <b>verde</b>. Quem aposta primeiro abre a rodada e todo mundo tem <b>30 segundos</b> para entrar. Depois a roleta gira uma vez e paga todas as apostas. Cada pessoa pode fazer até 5 apostas por rodada.</p>
+          <p>São 36 números mais o zero. Vermelhos, pretos e o zero é <b>verde</b>. Quem aposta primeiro abre a rodada e todo mundo tem <b>30 segundos</b> para entrar. Depois a roleta gira uma vez e paga todas as apostas. Cada pessoa faz <b>uma aposta</b> por rodada. Com a roleta aberta, 21 e poker esperam a rodada acabar.</p>
           <div class="mesa" aria-label="Mesa da roleta" id="mesa"></div>
           <div class="legenda"><span><i style="background:#c0152f"></i>vermelho</span><span><i style="background:#15151f;box-shadow:inset 0 0 0 1px var(--linha)"></i>preto</span><span><i style="background:#0a8f4a"></i>verde (zero)</span></div>
           <p><b>Como apostar:</b> <b>!roleta valor aposta</b>, com o valor primeiro.</p>
@@ -149,8 +149,9 @@
           <ul>
             <li>Se o dealer tiver blackjack, a mão acaba na hora. Se você também tiver, é empate.</li>
             <li>Não há divisão de pares nem seguro.</li>
-            <li>Cada pessoa joga a sua mão, então várias pessoas podem jogar ao mesmo tempo.</li>
-            <li>Mão parada por 3 minutos é encerrada sozinha como se você tivesse parado.</li>
+            <li><b>Uma mesa por vez:</b> enquanto alguém joga 21, poker ou a roleta está aberta, os outros esperam acabar para começar. Assim a tela não fica poluída.</li>
+            <li>Se o YouTube bloquear a mensagem repetida, use outra palavra para o mesmo comando: <b>!mais</b>, <b>!pedir</b> ou <b>!c</b> (carta), <b>!stand</b> (parar), <b>!dobra</b> (dobrar), ou escreva algo depois, como <b>!carta 2</b>.</li>
+            <li>Mão parada por 2 minutos é encerrada sozinha como se você tivesse parado.</li>
           </ul>
         </div></article>
       </div>
@@ -188,7 +189,7 @@
             </tbody>
           </table>
           <p>Exemplo: ante de 50, você paga e vence. Foram reservados 150 e você recebe 300, lucro de 150.</p>
-          <p>Mão parada por 3 minutos é encerrada sozinha como desistência.</p>
+          <p>Mão parada por 2 minutos é encerrada sozinha como desistência. Também vale a regra de uma mesa por vez. Apelidos: <b>!call</b> ou <b>!igualar</b> (pagar), <b>!fold</b> ou <b>!correr</b> (desistir).</p>
         </div></article>
         <article class="cs-card hud"><div class="hud-in pad">
           <h3>Ranking das mãos</h3>
