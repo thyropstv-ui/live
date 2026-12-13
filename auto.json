@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-12T19:00:18.750Z",
+  "atualizado": "2026-12-13T08:15:05.666Z",
   "guia": {
     "playlists": [
       {
@@ -7,7 +7,7 @@
         "nome": "Raiden Densetsu: Raiden Trad - Hall Dos Conquistadores",
         "url": "https://www.youtube.com/playlist?list=PLSSy3oK-pcNU",
         "console": "",
-        "descricao": "50 vídeos"
+        "descricao": "51 vídeos"
       },
       {
         "pid": "PLBFlGjjqy-s0",
@@ -275,31 +275,25 @@
     "console": ""
   },
   "gameplayAtual": {
-    "id": "cHFg5pkuy6k",
-    "titulo": "Penguin Land (MS) | LIVE🏆01/32 #03 #halldosconquistadores #filhosdooutropinguim",
-    "data": "2026-12-12T19:00:18.746Z",
-    "playlist": "ao vivo",
+    "id": "BipjDMs7IuY",
+    "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆82/85 #45 #halldosconquistadores #lixao",
+    "data": "2026-12-13T05:59:37Z",
+    "playlist": "lives do canal",
     "jogo": {
-      "id": 10323,
-      "titulo": "Penguin Land",
-      "console": "Master System",
-      "imagem": "https://media.retroachievements.org/Images/125032.png",
-      "ganhas": 2,
-      "conquistas": 32
+      "id": 114,
+      "titulo": "Raiden Densetsu: Raiden Trad",
+      "console": "Genesis/Mega Drive",
+      "imagem": "https://media.retroachievements.org/Images/064550.png",
+      "ganhas": 82,
+      "conquistas": 85
     }
   },
-  "aoVivo": {
-    "id": "cHFg5pkuy6k",
-    "titulo": "Penguin Land (MS) | LIVE🏆01/32 #03 #halldosconquistadores #filhosdooutropinguim"
-  },
-  "aoVivoVertical": {
-    "id": "UwaBCmjurG0",
-    "titulo": "📱 VERTICAL | Penguin Land (MS) | LIVE🏆01/32 #03 #halldosconquistadores #filhosdooutropinguim"
-  },
+  "aoVivo": null,
+  "aoVivoVertical": null,
   "proxima": null,
   "proximaVertical": null,
   "placar": {
-    "atualizado": "2026-12-12T19:00:18.750Z",
+    "atualizado": "2026-12-13T08:15:05.665Z",
     "consoles": [
       {
         "nome": "PlayStation",
