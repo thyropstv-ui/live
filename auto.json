@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-13T08:15:05.666Z",
+  "atualizado": "2026-12-14T00:14:09.062Z",
   "guia": {
     "playlists": [
       {
@@ -7,7 +7,7 @@
         "nome": "Raiden Densetsu: Raiden Trad - Hall Dos Conquistadores",
         "url": "https://www.youtube.com/playlist?list=PLSSy3oK-pcNU",
         "console": "",
-        "descricao": "51 vídeos"
+        "descricao": "52 vídeos"
       },
       {
         "pid": "PLBFlGjjqy-s0",
@@ -275,16 +275,16 @@
     "console": ""
   },
   "gameplayAtual": {
-    "id": "BipjDMs7IuY",
-    "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆82/85 #45 #halldosconquistadores #lixao",
-    "data": "2026-12-13T05:59:37Z",
+    "id": "69sJ3LcqH8Y",
+    "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆82/85 #46 #halldosconquistadores #lixao",
+    "data": "2026-12-13T17:31:57Z",
     "playlist": "lives do canal",
     "jogo": {
       "id": 114,
       "titulo": "Raiden Densetsu: Raiden Trad",
       "console": "Genesis/Mega Drive",
       "imagem": "https://media.retroachievements.org/Images/064550.png",
-      "ganhas": 82,
+      "ganhas": 85,
       "conquistas": 85
     }
   },
@@ -293,7 +293,7 @@
   "proxima": null,
   "proximaVertical": null,
   "placar": {
-    "atualizado": "2026-12-13T08:15:05.665Z",
+    "atualizado": "2026-12-14T00:14:09.061Z",
     "consoles": [
       {
         "nome": "PlayStation",
@@ -325,11 +325,11 @@
       {
         "nome": "Genesis/Mega Drive",
         "sigla": "GD",
-        "platinados": 7,
-        "zerados": 7,
-        "emLive": 5,
-        "emAndamento": 1,
-        "tempoSeg": 664479
+        "platinados": 8,
+        "zerados": 8,
+        "emLive": 6,
+        "emAndamento": 0,
+        "tempoSeg": 687940
       },
       {
         "nome": "Nintendo 64",
@@ -415,6 +415,20 @@
     ],
     "jogos": [
       {
+        "id": 114,
+        "titulo": "Raiden Densetsu: Raiden Trad",
+        "console": "Genesis/Mega Drive",
+        "imagem": "https://media.retroachievements.org/Images/064550.png",
+        "conquistas": 85,
+        "ganhas": 85,
+        "pct": 100,
+        "platinado": true,
+        "zerado": true,
+        "data": "2026-12-13T17:24:23+00:00",
+        "emLive": true,
+        "tempoSeg": 384816
+      },
+      {
         "id": 10323,
         "titulo": "Penguin Land",
         "console": "Master System",
@@ -427,20 +441,6 @@
         "data": "2026-12-12T18:58:44+00:00",
         "emLive": true,
         "tempoSeg": 9918
-      },
-      {
-        "id": 114,
-        "titulo": "Raiden Densetsu: Raiden Trad",
-        "console": "Genesis/Mega Drive",
-        "imagem": "https://media.retroachievements.org/Images/064550.png",
-        "conquistas": 85,
-        "ganhas": 82,
-        "pct": 96,
-        "platinado": false,
-        "zerado": false,
-        "data": "2026-12-11T01:44:02+00:00",
-        "emLive": true,
-        "tempoSeg": 361355
       },
       {
         "id": 22873,
@@ -1651,6 +1651,45 @@
   },
   "conquistas": [
     {
+      "id": 312081,
+      "titulo": "Order: 'Do not bomb!' IX",
+      "descricao": "Defeat Boss on Special Stage without using bombs or dying",
+      "pontos": 25,
+      "imagem": "https://media.retroachievements.org/Badge/345286.png",
+      "jogo": "Raiden Densetsu: Raiden Trad",
+      "jogoId": 114,
+      "console": "Genesis/Mega Drive",
+      "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
+      "data": "2026-12-13T17:24:23Z",
+      "hardcore": true
+    },
+    {
+      "id": 312080,
+      "titulo": "Final Battle [Ace]",
+      "descricao": "Complete Special Stage without dying",
+      "pontos": 25,
+      "imagem": "https://media.retroachievements.org/Badge/345285.png",
+      "jogo": "Raiden Densetsu: Raiden Trad",
+      "jogoId": 114,
+      "console": "Genesis/Mega Drive",
+      "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
+      "data": "2026-12-13T17:24:23Z",
+      "hardcore": true
+    },
+    {
+      "id": 312079,
+      "titulo": "Final Battle",
+      "descricao": "Complete Special Stage",
+      "pontos": 10,
+      "imagem": "https://media.retroachievements.org/Badge/345284.png",
+      "jogo": "Raiden Densetsu: Raiden Trad",
+      "jogoId": 114,
+      "console": "Genesis/Mega Drive",
+      "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
+      "data": "2026-12-13T17:24:23Z",
+      "hardcore": true
+    },
+    {
       "id": 572686,
       "titulo": "Get Out of Here Tormented Soul",
       "descricao": "Find a Ghost in any round",
@@ -1713,45 +1752,6 @@
       "console": "Genesis/Mega Drive",
       "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
       "data": "2026-12-09T02:56:21Z",
-      "hardcore": true
-    },
-    {
-      "id": 312074,
-      "titulo": "Enemy Fortress [Ace]",
-      "descricao": "Complete Stage 8 on Hard difficulty without dying",
-      "pontos": 25,
-      "imagem": "https://media.retroachievements.org/Badge/345279.png",
-      "jogo": "Raiden Densetsu: Raiden Trad",
-      "jogoId": 114,
-      "console": "Genesis/Mega Drive",
-      "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
-      "data": "2026-12-04T02:30:22Z",
-      "hardcore": true
-    },
-    {
-      "id": 312073,
-      "titulo": "Enemy Fortress [Hard]",
-      "descricao": "Complete Stage 8 on Hard difficulty",
-      "pontos": 10,
-      "imagem": "https://media.retroachievements.org/Badge/345278.png",
-      "jogo": "Raiden Densetsu: Raiden Trad",
-      "jogoId": 114,
-      "console": "Genesis/Mega Drive",
-      "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
-      "data": "2026-12-04T02:30:22Z",
-      "hardcore": true
-    },
-    {
-      "id": 312072,
-      "titulo": "Enemy Fortress [Normal]",
-      "descricao": "Complete Stage 8 on Normal difficulty or above",
-      "pontos": 10,
-      "imagem": "https://media.retroachievements.org/Badge/345277.png",
-      "jogo": "Raiden Densetsu: Raiden Trad",
-      "jogoId": 114,
-      "console": "Genesis/Mega Drive",
-      "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
-      "data": "2026-12-04T02:30:21Z",
       "hardcore": true
     }
   ]
