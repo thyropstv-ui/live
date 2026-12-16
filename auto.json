@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-15T11:48:17.676Z",
+  "atualizado": "2026-12-16T05:16:48.880Z",
   "guia": {
     "playlists": [
       {
@@ -110,18 +110,18 @@
         "descricao": "5 vídeos"
       },
       {
+        "pid": "PLTWSAUPEIGhE",
+        "nome": "Penguin Land - Master System",
+        "url": "https://www.youtube.com/playlist?list=PLTWSAUPEIGhE",
+        "console": "Master System",
+        "descricao": "4 vídeos"
+      },
+      {
         "pid": "PLdHkgfEt9Zqw",
         "nome": "Mickey Mousecapade",
         "url": "https://www.youtube.com/playlist?list=PLdHkgfEt9Zqw",
         "console": "",
         "descricao": "4 vídeos"
-      },
-      {
-        "pid": "PLTWSAUPEIGhE",
-        "nome": "Penguin Land - Master System",
-        "url": "https://www.youtube.com/playlist?list=PLTWSAUPEIGhE",
-        "console": "Master System",
-        "descricao": "3 vídeos"
       },
       {
         "pid": "PLKFr46Qx98DY",
@@ -275,17 +275,17 @@
     "console": ""
   },
   "gameplayAtual": {
-    "id": "69sJ3LcqH8Y",
-    "titulo": "Raiden Densetsu: Raiden Trad | LIVE🏆82/85 #46 #halldosconquistadores #lixao",
-    "data": "2026-12-13T17:31:57Z",
+    "id": "BeCxgkD-O8Q",
+    "titulo": "Penguin Land (MS) | LIVE🏆02/32 #04 #halldosconquistadores #filhosdooutropinguim",
+    "data": "2026-12-16T03:49:30Z",
     "playlist": "lives do canal",
     "jogo": {
-      "id": 114,
-      "titulo": "Raiden Densetsu: Raiden Trad",
-      "console": "Genesis/Mega Drive",
-      "imagem": "https://media.retroachievements.org/Images/064550.png",
-      "ganhas": 85,
-      "conquistas": 85
+      "id": 10323,
+      "titulo": "Penguin Land",
+      "console": "Master System",
+      "imagem": "https://media.retroachievements.org/Images/125032.png",
+      "ganhas": 4,
+      "conquistas": 32
     }
   },
   "aoVivo": null,
@@ -293,7 +293,7 @@
   "proxima": null,
   "proximaVertical": null,
   "placar": {
-    "atualizado": "2026-12-15T11:48:17.676Z",
+    "atualizado": "2026-12-16T05:16:48.879Z",
     "consoles": [
       {
         "nome": "PlayStation",
@@ -356,7 +356,7 @@
         "zerados": 1,
         "emLive": 1,
         "emAndamento": 1,
-        "tempoSeg": 24148
+        "tempoSeg": 40723
       },
       {
         "nome": "Dreamcast",
@@ -415,6 +415,20 @@
     ],
     "jogos": [
       {
+        "id": 10323,
+        "titulo": "Penguin Land",
+        "console": "Master System",
+        "imagem": "https://media.retroachievements.org/Images/125032.png",
+        "conquistas": 32,
+        "ganhas": 4,
+        "pct": 13,
+        "platinado": false,
+        "zerado": false,
+        "data": "2026-12-16T03:07:52+00:00",
+        "emLive": true,
+        "tempoSeg": 26493
+      },
+      {
         "id": 114,
         "titulo": "Raiden Densetsu: Raiden Trad",
         "console": "Genesis/Mega Drive",
@@ -427,20 +441,6 @@
         "data": "2026-12-13T17:24:23+00:00",
         "emLive": true,
         "tempoSeg": 384816
-      },
-      {
-        "id": 10323,
-        "titulo": "Penguin Land",
-        "console": "Master System",
-        "imagem": "https://media.retroachievements.org/Images/125032.png",
-        "conquistas": 32,
-        "ganhas": 2,
-        "pct": 6,
-        "platinado": false,
-        "zerado": false,
-        "data": "2026-12-12T18:58:44+00:00",
-        "emLive": true,
-        "tempoSeg": 9918
       },
       {
         "id": 22873,
@@ -1651,6 +1651,32 @@
   },
   "conquistas": [
     {
+      "id": 572557,
+      "titulo": "Powerful Egg",
+      "descricao": "Find a Blue Egg in any round",
+      "pontos": 3,
+      "imagem": "https://media.retroachievements.org/Badge/671048.png",
+      "jogo": "Penguin Land",
+      "jogoId": 10323,
+      "console": "Master System",
+      "jogoImagem": "https://media.retroachievements.org/Images/125032.png",
+      "data": "2026-12-16T03:07:52Z",
+      "hardcore": true
+    },
+    {
+      "id": 571235,
+      "titulo": "I Have Powers",
+      "descricao": "Find a Spring in any round",
+      "pontos": 3,
+      "imagem": "https://media.retroachievements.org/Badge/671047.png",
+      "jogo": "Penguin Land",
+      "jogoId": 10323,
+      "console": "Master System",
+      "jogoImagem": "https://media.retroachievements.org/Images/125032.png",
+      "data": "2026-12-16T01:25:46Z",
+      "hardcore": true
+    },
+    {
       "id": 312081,
       "titulo": "Order: 'Do not bomb!' IX",
       "descricao": "Defeat Boss on Special Stage without using bombs or dying",
@@ -1726,32 +1752,6 @@
       "console": "Genesis/Mega Drive",
       "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
       "data": "2026-12-11T01:44:02Z",
-      "hardcore": true
-    },
-    {
-      "id": 312094,
-      "titulo": "Aerobatics",
-      "descricao": "Accumulate at least 2 000 000 score in one session [Normal or above]",
-      "pontos": 10,
-      "imagem": "https://media.retroachievements.org/Badge/345299.png",
-      "jogo": "Raiden Densetsu: Raiden Trad",
-      "jogoId": 114,
-      "console": "Genesis/Mega Drive",
-      "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
-      "data": "2026-12-10T02:25:43Z",
-      "hardcore": true
-    },
-    {
-      "id": 312095,
-      "titulo": "1CC",
-      "descricao": "Complete entire game without using Continue [Normal or above]",
-      "pontos": 25,
-      "imagem": "https://media.retroachievements.org/Badge/345300.png",
-      "jogo": "Raiden Densetsu: Raiden Trad",
-      "jogoId": 114,
-      "console": "Genesis/Mega Drive",
-      "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
-      "data": "2026-12-09T02:56:21Z",
       "hardcore": true
     }
   ]
