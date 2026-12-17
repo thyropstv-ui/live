@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-16T23:16:18.257Z",
+  "atualizado": "2026-12-17T03:35:21.862Z",
   "guia": {
     "playlists": [
       {
@@ -103,18 +103,18 @@
         "descricao": "9 vídeos"
       },
       {
+        "pid": "PLTWSAUPEIGhE",
+        "nome": "Penguin Land - Master System",
+        "url": "https://www.youtube.com/playlist?list=PLTWSAUPEIGhE",
+        "console": "Master System",
+        "descricao": "5 vídeos"
+      },
+      {
         "pid": "PLM6jjBhHtEtc",
         "nome": "Combat Cars",
         "url": "https://www.youtube.com/playlist?list=PLM6jjBhHtEtc",
         "console": "",
         "descricao": "5 vídeos"
-      },
-      {
-        "pid": "PLTWSAUPEIGhE",
-        "nome": "Penguin Land - Master System",
-        "url": "https://www.youtube.com/playlist?list=PLTWSAUPEIGhE",
-        "console": "Master System",
-        "descricao": "4 vídeos"
       },
       {
         "pid": "PLdHkgfEt9Zqw",
@@ -275,16 +275,16 @@
     "console": ""
   },
   "gameplayAtual": {
-    "id": "BeCxgkD-O8Q",
-    "titulo": "Penguin Land (MS) | LIVE🏆02/32 #04 #halldosconquistadores #filhosdooutropinguim",
-    "data": "2026-12-16T03:49:30Z",
+    "id": "ai35EXYkbbo",
+    "titulo": "Penguin Land (MS) | LIVE🏆04/32 #05 #halldosconquistadores #filhosdooutropinguim",
+    "data": "2026-12-17T02:55:36Z",
     "playlist": "lives do canal",
     "jogo": {
       "id": 10323,
       "titulo": "Penguin Land",
       "console": "Master System",
       "imagem": "https://media.retroachievements.org/Images/125032.png",
-      "ganhas": 4,
+      "ganhas": 5,
       "conquistas": 32
     }
   },
@@ -293,7 +293,7 @@
   "proxima": null,
   "proximaVertical": null,
   "placar": {
-    "atualizado": "2026-12-16T23:16:18.257Z",
+    "atualizado": "2026-12-17T03:35:21.861Z",
     "consoles": [
       {
         "nome": "PlayStation",
@@ -356,7 +356,7 @@
         "zerados": 1,
         "emLive": 1,
         "emAndamento": 1,
-        "tempoSeg": 40723
+        "tempoSeg": 49237
       },
       {
         "nome": "Dreamcast",
@@ -420,13 +420,13 @@
         "console": "Master System",
         "imagem": "https://media.retroachievements.org/Images/125032.png",
         "conquistas": 32,
-        "ganhas": 4,
-        "pct": 13,
+        "ganhas": 5,
+        "pct": 16,
         "platinado": false,
         "zerado": false,
-        "data": "2026-12-16T03:07:52+00:00",
+        "data": "2026-12-17T01:08:48+00:00",
         "emLive": true,
-        "tempoSeg": 26493
+        "tempoSeg": 35007
       },
       {
         "id": 114,
@@ -1651,6 +1651,19 @@
   },
   "conquistas": [
     {
+      "id": 570641,
+      "titulo": "A Tiring Journey",
+      "descricao": "Complete rounds 1 through 5 consecutively without breaking the egg. Restart from the starting round using the level select menu",
+      "pontos": 10,
+      "imagem": "https://media.retroachievements.org/Badge/671026.png",
+      "jogo": "Penguin Land",
+      "jogoId": 10323,
+      "console": "Master System",
+      "jogoImagem": "https://media.retroachievements.org/Images/125032.png",
+      "data": "2026-12-17T01:08:48Z",
+      "hardcore": true
+    },
+    {
       "id": 572557,
       "titulo": "Powerful Egg",
       "descricao": "Find a Blue Egg in any round",
@@ -1739,19 +1752,6 @@
       "console": "Master System",
       "jogoImagem": "https://media.retroachievements.org/Images/125032.png",
       "data": "2026-12-12T01:48:41Z",
-      "hardcore": true
-    },
-    {
-      "id": 312096,
-      "titulo": "Ace of Space",
-      "descricao": "Complete entire game without dying [Normal or above]",
-      "pontos": 50,
-      "imagem": "https://media.retroachievements.org/Badge/345301.png",
-      "jogo": "Raiden Densetsu: Raiden Trad",
-      "jogoId": 114,
-      "console": "Genesis/Mega Drive",
-      "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
-      "data": "2026-12-11T01:44:02Z",
       "hardcore": true
     }
   ]
