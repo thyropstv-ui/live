@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-19T19:22:23.659Z",
+  "atualizado": "2026-12-19T22:36:42.259Z",
   "guia": {
     "playlists": [
       {
@@ -107,7 +107,7 @@
         "nome": "Penguin Land - Master System",
         "url": "https://www.youtube.com/playlist?list=PLTWSAUPEIGhE",
         "console": "Master System",
-        "descricao": "6 vídeos"
+        "descricao": "7 vídeos"
       },
       {
         "pid": "PLM6jjBhHtEtc",
@@ -275,10 +275,10 @@
     "console": ""
   },
   "gameplayAtual": {
-    "id": "xGOwU9P71ao",
-    "titulo": "Penguin Land (MS) | LIVE🏆05/32 #06 #halldosconquistadores #filhosdooutropinguim",
-    "data": "2026-12-17T12:46:00Z",
-    "playlist": "lives do canal",
+    "id": "C0qMpORNjn4",
+    "titulo": "Penguin Land (MS) | LIVE🏆05/32 #07 #halldosconquistadores #filhosdooutropinguim",
+    "data": "2026-12-19T22:36:42.255Z",
+    "playlist": "ao vivo",
     "jogo": {
       "id": 10323,
       "titulo": "Penguin Land",
@@ -288,12 +288,18 @@
       "conquistas": 32
     }
   },
-  "aoVivo": null,
-  "aoVivoVertical": null,
+  "aoVivo": {
+    "id": "C0qMpORNjn4",
+    "titulo": "Penguin Land (MS) | LIVE🏆05/32 #07 #halldosconquistadores #filhosdooutropinguim"
+  },
+  "aoVivoVertical": {
+    "id": "97xKizE8up8",
+    "titulo": "📱 VERTICAL | Penguin Land (MS) | LIVE🏆05/32 #07 #halldosconquistadores #filhosdooutropinguim"
+  },
   "proxima": null,
   "proximaVertical": null,
   "placar": {
-    "atualizado": "2026-12-19T19:22:23.658Z",
+    "atualizado": "2026-12-19T22:36:42.259Z",
     "consoles": [
       {
         "nome": "PlayStation",
