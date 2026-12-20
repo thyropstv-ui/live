@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-19T22:36:42.259Z",
+  "atualizado": "2026-12-20T01:29:40.513Z",
   "guia": {
     "playlists": [
       {
@@ -277,29 +277,23 @@
   "gameplayAtual": {
     "id": "C0qMpORNjn4",
     "titulo": "Penguin Land (MS) | LIVE🏆05/32 #07 #halldosconquistadores #filhosdooutropinguim",
-    "data": "2026-12-19T22:36:42.255Z",
-    "playlist": "ao vivo",
+    "data": "2026-12-20T01:25:12Z",
+    "playlist": "lives do canal",
     "jogo": {
       "id": 10323,
       "titulo": "Penguin Land",
       "console": "Master System",
       "imagem": "https://media.retroachievements.org/Images/125032.png",
-      "ganhas": 5,
+      "ganhas": 9,
       "conquistas": 32
     }
   },
-  "aoVivo": {
-    "id": "C0qMpORNjn4",
-    "titulo": "Penguin Land (MS) | LIVE🏆05/32 #07 #halldosconquistadores #filhosdooutropinguim"
-  },
-  "aoVivoVertical": {
-    "id": "97xKizE8up8",
-    "titulo": "📱 VERTICAL | Penguin Land (MS) | LIVE🏆05/32 #07 #halldosconquistadores #filhosdooutropinguim"
-  },
+  "aoVivo": null,
+  "aoVivoVertical": null,
   "proxima": null,
   "proximaVertical": null,
   "placar": {
-    "atualizado": "2026-12-19T22:36:42.259Z",
+    "atualizado": "2026-12-20T01:29:40.512Z",
     "consoles": [
       {
         "nome": "PlayStation",
@@ -356,13 +350,22 @@
         "tempoSeg": 116606
       },
       {
+        "nome": "GameCube",
+        "sigla": "G",
+        "platinados": 1,
+        "zerados": 1,
+        "emLive": 0,
+        "emAndamento": 1,
+        "tempoSeg": 385221
+      },
+      {
         "nome": "Master System",
         "sigla": "SMS",
         "platinados": 1,
         "zerados": 1,
         "emLive": 1,
         "emAndamento": 1,
-        "tempoSeg": 49237
+        "tempoSeg": 61472
       },
       {
         "nome": "Dreamcast",
@@ -401,15 +404,6 @@
         "tempoSeg": 149874
       },
       {
-        "nome": "GameCube",
-        "sigla": "G",
-        "platinados": 1,
-        "zerados": 1,
-        "emLive": 0,
-        "emAndamento": 1,
-        "tempoSeg": 381259
-      },
-      {
         "nome": "Game Boy Color",
         "sigla": "GBC",
         "platinados": 1,
@@ -421,18 +415,32 @@
     ],
     "jogos": [
       {
+        "id": 30150,
+        "titulo": "~Hack~ Mario Kart: Double Dash!! Plus",
+        "console": "GameCube",
+        "imagem": "https://media.retroachievements.org/Images/106371.png",
+        "conquistas": 358,
+        "ganhas": 62,
+        "pct": 17,
+        "platinado": false,
+        "zerado": false,
+        "data": "2026-12-20T01:22:06+00:00",
+        "emLive": false,
+        "tempoSeg": 118005
+      },
+      {
         "id": 10323,
         "titulo": "Penguin Land",
         "console": "Master System",
         "imagem": "https://media.retroachievements.org/Images/125032.png",
         "conquistas": 32,
-        "ganhas": 5,
-        "pct": 16,
+        "ganhas": 9,
+        "pct": 28,
         "platinado": false,
         "zerado": false,
-        "data": "2026-12-17T01:08:48+00:00",
+        "data": "2026-12-20T00:13:04+00:00",
         "emLive": true,
-        "tempoSeg": 35007
+        "tempoSeg": 47242
       },
       {
         "id": 114,
@@ -993,20 +1001,6 @@
         "data": "2026-01-21T23:37:11+00:00",
         "emLive": false,
         "tempoSeg": 8146
-      },
-      {
-        "id": 30150,
-        "titulo": "~Hack~ Mario Kart: Double Dash!! Plus",
-        "console": "GameCube",
-        "imagem": "https://media.retroachievements.org/Images/106371.png",
-        "conquistas": 358,
-        "ganhas": 61,
-        "pct": 17,
-        "platinado": false,
-        "zerado": false,
-        "data": "2026-01-14T22:49:32+00:00",
-        "emLive": false,
-        "tempoSeg": 114043
       },
       {
         "id": 11359,
@@ -1657,6 +1651,71 @@
   },
   "conquistas": [
     {
+      "id": 509235,
+      "titulo": "Mirror Mushroom Cup 1 Gold",
+      "descricao": "Get a Gold Trophy in the Mirror Mushroom Cup 1",
+      "pontos": 5,
+      "imagem": "https://media.retroachievements.org/Badge/610266.png",
+      "jogo": "~Hack~ Mario Kart: Double Dash!! Plus",
+      "jogoId": 30150,
+      "console": "GameCube",
+      "jogoImagem": "https://media.retroachievements.org/Images/106371.png",
+      "data": "2026-12-20T01:22:06Z",
+      "hardcore": true
+    },
+    {
+      "id": 569019,
+      "titulo": "My Music Box",
+      "descricao": "Access the sound test screen",
+      "pontos": 2,
+      "imagem": "https://media.retroachievements.org/Badge/671051.png",
+      "jogo": "Penguin Land",
+      "jogoId": 10323,
+      "console": "Master System",
+      "jogoImagem": "https://media.retroachievements.org/Images/125032.png",
+      "data": "2026-12-20T00:13:04Z",
+      "hardcore": true
+    },
+    {
+      "id": 569018,
+      "titulo": "Beginning of the Journey 1-10",
+      "descricao": "Complete rounds 1-10 in a single session",
+      "pontos": 5,
+      "imagem": "https://media.retroachievements.org/Badge/671021.png",
+      "jogo": "Penguin Land",
+      "jogoId": 10323,
+      "console": "Master System",
+      "jogoImagem": "https://media.retroachievements.org/Images/125032.png",
+      "data": "2026-12-20T00:10:56Z",
+      "hardcore": true
+    },
+    {
+      "id": 572594,
+      "titulo": "I Don't Want to See This Eagle Anymore",
+      "descricao": "Complete rounds 6 through 10 without the Eagle appearing. Restart from the starting round using the level select menu",
+      "pontos": 25,
+      "imagem": "https://media.retroachievements.org/Badge/671043.png",
+      "jogo": "Penguin Land",
+      "jogoId": 10323,
+      "console": "Master System",
+      "jogoImagem": "https://media.retroachievements.org/Images/125032.png",
+      "data": "2026-12-19T23:22:08Z",
+      "hardcore": true
+    },
+    {
+      "id": 570642,
+      "titulo": "A Thorn in My Side",
+      "descricao": "Complete rounds 6 through 10 consecutively without breaking the egg. Restart from the starting round using the level select menu",
+      "pontos": 10,
+      "imagem": "https://media.retroachievements.org/Badge/671027.png",
+      "jogo": "Penguin Land",
+      "jogoId": 10323,
+      "console": "Master System",
+      "jogoImagem": "https://media.retroachievements.org/Images/125032.png",
+      "data": "2026-12-19T23:22:08Z",
+      "hardcore": true
+    },
+    {
       "id": 570641,
       "titulo": "A Tiring Journey",
       "descricao": "Complete rounds 1 through 5 consecutively without breaking the egg. Restart from the starting round using the level select menu",
@@ -1693,71 +1752,6 @@
       "console": "Master System",
       "jogoImagem": "https://media.retroachievements.org/Images/125032.png",
       "data": "2026-12-16T01:25:46Z",
-      "hardcore": true
-    },
-    {
-      "id": 312081,
-      "titulo": "Order: 'Do not bomb!' IX",
-      "descricao": "Defeat Boss on Special Stage without using bombs or dying",
-      "pontos": 25,
-      "imagem": "https://media.retroachievements.org/Badge/345286.png",
-      "jogo": "Raiden Densetsu: Raiden Trad",
-      "jogoId": 114,
-      "console": "Genesis/Mega Drive",
-      "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
-      "data": "2026-12-13T17:24:23Z",
-      "hardcore": true
-    },
-    {
-      "id": 312080,
-      "titulo": "Final Battle [Ace]",
-      "descricao": "Complete Special Stage without dying",
-      "pontos": 25,
-      "imagem": "https://media.retroachievements.org/Badge/345285.png",
-      "jogo": "Raiden Densetsu: Raiden Trad",
-      "jogoId": 114,
-      "console": "Genesis/Mega Drive",
-      "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
-      "data": "2026-12-13T17:24:23Z",
-      "hardcore": true
-    },
-    {
-      "id": 312079,
-      "titulo": "Final Battle",
-      "descricao": "Complete Special Stage",
-      "pontos": 10,
-      "imagem": "https://media.retroachievements.org/Badge/345284.png",
-      "jogo": "Raiden Densetsu: Raiden Trad",
-      "jogoId": 114,
-      "console": "Genesis/Mega Drive",
-      "jogoImagem": "https://media.retroachievements.org/Images/064550.png",
-      "data": "2026-12-13T17:24:23Z",
-      "hardcore": true
-    },
-    {
-      "id": 572686,
-      "titulo": "Get Out of Here Tormented Soul",
-      "descricao": "Find a Ghost in any round",
-      "pontos": 3,
-      "imagem": "https://media.retroachievements.org/Badge/671046.png",
-      "jogo": "Penguin Land",
-      "jogoId": 10323,
-      "console": "Master System",
-      "jogoImagem": "https://media.retroachievements.org/Images/125032.png",
-      "data": "2026-12-12T18:58:44Z",
-      "hardcore": true
-    },
-    {
-      "id": 586415,
-      "titulo": "Heavy Feet",
-      "descricao": "Complete round 1 without jumping and with 70 seconds or more left on the clock",
-      "pontos": 5,
-      "imagem": "https://media.retroachievements.org/Badge/735846.png",
-      "jogo": "Penguin Land",
-      "jogoId": 10323,
-      "console": "Master System",
-      "jogoImagem": "https://media.retroachievements.org/Images/125032.png",
-      "data": "2026-12-12T01:48:41Z",
       "hardcore": true
     }
   ]
