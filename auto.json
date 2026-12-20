@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-20T13:51:38.195Z",
+  "atualizado": "2026-12-20T17:59:41.682Z",
   "guia": {
     "playlists": [
       {
@@ -107,7 +107,7 @@
         "nome": "Penguin Land - Master System",
         "url": "https://www.youtube.com/playlist?list=PLTWSAUPEIGhE",
         "console": "Master System",
-        "descricao": "7 vídeos"
+        "descricao": "8 vídeos"
       },
       {
         "pid": "PLM6jjBhHtEtc",
@@ -275,9 +275,9 @@
     "console": ""
   },
   "gameplayAtual": {
-    "id": "C0qMpORNjn4",
-    "titulo": "Penguin Land (MS) | LIVE🏆05/32 #07 #halldosconquistadores #filhosdooutropinguim",
-    "data": "2026-12-20T01:25:12Z",
+    "id": "y55Bmm2K3Ds",
+    "titulo": "Penguin Land (MS) | LIVE🏆07/32 #08 #halldosconquistadores #filhosdooutropinguim",
+    "data": "2026-12-20T16:22:47Z",
     "playlist": "lives do canal",
     "jogo": {
       "id": 10323,
@@ -293,7 +293,7 @@
   "proxima": null,
   "proximaVertical": null,
   "placar": {
-    "atualizado": "2026-12-20T13:51:38.194Z",
+    "atualizado": "2026-12-20T17:59:41.681Z",
     "consoles": [
       {
         "nome": "PlayStation",
@@ -350,15 +350,6 @@
         "tempoSeg": 116606
       },
       {
-        "nome": "GameCube",
-        "sigla": "G",
-        "platinados": 1,
-        "zerados": 1,
-        "emLive": 0,
-        "emAndamento": 1,
-        "tempoSeg": 385221
-      },
-      {
         "nome": "Master System",
         "sigla": "SMS",
         "platinados": 1,
@@ -366,6 +357,15 @@
         "emLive": 1,
         "emAndamento": 1,
         "tempoSeg": 61472
+      },
+      {
+        "nome": "GameCube",
+        "sigla": "G",
+        "platinados": 1,
+        "zerados": 1,
+        "emLive": 0,
+        "emAndamento": 1,
+        "tempoSeg": 385221
       },
       {
         "nome": "Dreamcast",
@@ -415,6 +415,20 @@
     ],
     "jogos": [
       {
+        "id": 10323,
+        "titulo": "Penguin Land",
+        "console": "Master System",
+        "imagem": "https://media.retroachievements.org/Images/125032.png",
+        "conquistas": 32,
+        "ganhas": 9,
+        "pct": 28,
+        "platinado": false,
+        "zerado": false,
+        "data": "2026-12-20T14:49:43+00:00",
+        "emLive": true,
+        "tempoSeg": 47242
+      },
+      {
         "id": 30150,
         "titulo": "~Hack~ Mario Kart: Double Dash!! Plus",
         "console": "GameCube",
@@ -427,20 +441,6 @@
         "data": "2026-12-20T01:22:06+00:00",
         "emLive": false,
         "tempoSeg": 118005
-      },
-      {
-        "id": 10323,
-        "titulo": "Penguin Land",
-        "console": "Master System",
-        "imagem": "https://media.retroachievements.org/Images/125032.png",
-        "conquistas": 32,
-        "ganhas": 9,
-        "pct": 28,
-        "platinado": false,
-        "zerado": false,
-        "data": "2026-12-20T00:13:04+00:00",
-        "emLive": true,
-        "tempoSeg": 47242
       },
       {
         "id": 114,
@@ -1651,6 +1651,32 @@
   },
   "conquistas": [
     {
+      "id": 572594,
+      "titulo": "I Don't Want to See This Eagle Anymore",
+      "descricao": "Complete rounds 6 through 10 without the Eagle appearing. Restart from the starting round using the level select menu",
+      "pontos": 25,
+      "imagem": "https://media.retroachievements.org/Badge/671043.png",
+      "jogo": "Penguin Land",
+      "jogoId": 10323,
+      "console": "Master System",
+      "jogoImagem": "https://media.retroachievements.org/Images/125032.png",
+      "data": "2026-12-20T14:49:43Z",
+      "hardcore": true
+    },
+    {
+      "id": 570642,
+      "titulo": "A Thorn in My Side",
+      "descricao": "Complete rounds 6 through 10 consecutively without breaking the egg. Restart from the starting round using the level select menu",
+      "pontos": 10,
+      "imagem": "https://media.retroachievements.org/Badge/671027.png",
+      "jogo": "Penguin Land",
+      "jogoId": 10323,
+      "console": "Master System",
+      "jogoImagem": "https://media.retroachievements.org/Images/125032.png",
+      "data": "2026-12-20T14:49:42Z",
+      "hardcore": true
+    },
+    {
       "id": 509235,
       "titulo": "Mirror Mushroom Cup 1 Gold",
       "descricao": "Get a Gold Trophy in the Mirror Mushroom Cup 1",
@@ -1687,32 +1713,6 @@
       "console": "Master System",
       "jogoImagem": "https://media.retroachievements.org/Images/125032.png",
       "data": "2026-12-20T00:10:56Z",
-      "hardcore": true
-    },
-    {
-      "id": 572594,
-      "titulo": "I Don't Want to See This Eagle Anymore",
-      "descricao": "Complete rounds 6 through 10 without the Eagle appearing. Restart from the starting round using the level select menu",
-      "pontos": 25,
-      "imagem": "https://media.retroachievements.org/Badge/671043.png",
-      "jogo": "Penguin Land",
-      "jogoId": 10323,
-      "console": "Master System",
-      "jogoImagem": "https://media.retroachievements.org/Images/125032.png",
-      "data": "2026-12-19T23:22:08Z",
-      "hardcore": true
-    },
-    {
-      "id": 570642,
-      "titulo": "A Thorn in My Side",
-      "descricao": "Complete rounds 6 through 10 consecutively without breaking the egg. Restart from the starting round using the level select menu",
-      "pontos": 10,
-      "imagem": "https://media.retroachievements.org/Badge/671027.png",
-      "jogo": "Penguin Land",
-      "jogoId": 10323,
-      "console": "Master System",
-      "jogoImagem": "https://media.retroachievements.org/Images/125032.png",
-      "data": "2026-12-19T23:22:08Z",
       "hardcore": true
     },
     {
