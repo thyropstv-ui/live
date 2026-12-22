@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-21T23:18:36.532Z",
+  "atualizado": "2026-12-22T04:26:44.327Z",
   "guia": {
     "playlists": [
       {
@@ -7,7 +7,7 @@
         "nome": "Raiden Densetsu: Raiden Trad - Hall Dos Conquistadores",
         "url": "https://www.youtube.com/playlist?list=PLSSy3oK-pcNU",
         "console": "",
-        "descricao": "52 vídeos"
+        "descricao": "51 vídeos"
       },
       {
         "pid": "PLBFlGjjqy-s0",
@@ -293,7 +293,7 @@
   "proxima": null,
   "proximaVertical": null,
   "placar": {
-    "atualizado": "2026-12-21T23:18:36.532Z",
+    "atualizado": "2026-12-22T04:26:44.326Z",
     "consoles": [
       {
         "nome": "PlayStation",
@@ -350,6 +350,15 @@
         "tempoSeg": 116606
       },
       {
+        "nome": "GameCube",
+        "sigla": "G",
+        "platinados": 1,
+        "zerados": 1,
+        "emLive": 0,
+        "emAndamento": 1,
+        "tempoSeg": 388998
+      },
+      {
         "nome": "Master System",
         "sigla": "SMS",
         "platinados": 1,
@@ -357,15 +366,6 @@
         "emLive": 1,
         "emAndamento": 1,
         "tempoSeg": 61472
-      },
-      {
-        "nome": "GameCube",
-        "sigla": "G",
-        "platinados": 1,
-        "zerados": 1,
-        "emLive": 0,
-        "emAndamento": 1,
-        "tempoSeg": 385221
       },
       {
         "nome": "Dreamcast",
@@ -415,6 +415,20 @@
     ],
     "jogos": [
       {
+        "id": 30150,
+        "titulo": "~Hack~ Mario Kart: Double Dash!! Plus",
+        "console": "GameCube",
+        "imagem": "https://media.retroachievements.org/Images/106371.png",
+        "conquistas": 358,
+        "ganhas": 64,
+        "pct": 18,
+        "platinado": false,
+        "zerado": false,
+        "data": "2026-12-22T02:31:33+00:00",
+        "emLive": false,
+        "tempoSeg": 121782
+      },
+      {
         "id": 10323,
         "titulo": "Penguin Land",
         "console": "Master System",
@@ -427,20 +441,6 @@
         "data": "2026-12-20T14:49:43+00:00",
         "emLive": true,
         "tempoSeg": 47242
-      },
-      {
-        "id": 30150,
-        "titulo": "~Hack~ Mario Kart: Double Dash!! Plus",
-        "console": "GameCube",
-        "imagem": "https://media.retroachievements.org/Images/106371.png",
-        "conquistas": 358,
-        "ganhas": 62,
-        "pct": 17,
-        "platinado": false,
-        "zerado": false,
-        "data": "2026-12-20T01:22:06+00:00",
-        "emLive": false,
-        "tempoSeg": 118005
       },
       {
         "id": 114,
@@ -1651,6 +1651,32 @@
   },
   "conquistas": [
     {
+      "id": 509207,
+      "titulo": "150cc Flower Cup 3 Gold",
+      "descricao": "Get a Gold Trophy in the 150cc Flower Cup 3",
+      "pontos": 5,
+      "imagem": "https://media.retroachievements.org/Badge/610238.png",
+      "jogo": "~Hack~ Mario Kart: Double Dash!! Plus",
+      "jogoId": 30150,
+      "console": "GameCube",
+      "jogoImagem": "https://media.retroachievements.org/Images/106371.png",
+      "data": "2026-12-22T02:31:33Z",
+      "hardcore": true
+    },
+    {
+      "id": 509197,
+      "titulo": "150cc Flower Cup 2 Gold",
+      "descricao": "Get a Gold Trophy in the 150cc Flower Cup 2",
+      "pontos": 5,
+      "imagem": "https://media.retroachievements.org/Badge/610228.png",
+      "jogo": "~Hack~ Mario Kart: Double Dash!! Plus",
+      "jogoId": 30150,
+      "console": "GameCube",
+      "jogoImagem": "https://media.retroachievements.org/Images/106371.png",
+      "data": "2026-12-22T02:03:13Z",
+      "hardcore": true
+    },
+    {
       "id": 572594,
       "titulo": "I Don't Want to See This Eagle Anymore",
       "descricao": "Complete rounds 6 through 10 without the Eagle appearing. Restart from the starting round using the level select menu",
@@ -1726,32 +1752,6 @@
       "console": "Master System",
       "jogoImagem": "https://media.retroachievements.org/Images/125032.png",
       "data": "2026-12-17T01:08:48Z",
-      "hardcore": true
-    },
-    {
-      "id": 572557,
-      "titulo": "Powerful Egg",
-      "descricao": "Find a Blue Egg in any round",
-      "pontos": 3,
-      "imagem": "https://media.retroachievements.org/Badge/671048.png",
-      "jogo": "Penguin Land",
-      "jogoId": 10323,
-      "console": "Master System",
-      "jogoImagem": "https://media.retroachievements.org/Images/125032.png",
-      "data": "2026-12-16T03:07:52Z",
-      "hardcore": true
-    },
-    {
-      "id": 571235,
-      "titulo": "I Have Powers",
-      "descricao": "Find a Spring in any round",
-      "pontos": 3,
-      "imagem": "https://media.retroachievements.org/Badge/671047.png",
-      "jogo": "Penguin Land",
-      "jogoId": 10323,
-      "console": "Master System",
-      "jogoImagem": "https://media.retroachievements.org/Images/125032.png",
-      "data": "2026-12-16T01:25:46Z",
       "hardcore": true
     }
   ]
