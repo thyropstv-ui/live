@@ -1,20 +1,20 @@
 {
-  "atualizado": "2026-12-22T23:59:14.109Z",
+  "atualizado": "2026-12-23T04:42:45.891Z",
   "guia": {
     "playlists": [
-      {
-        "pid": "PLSSy3oK-pcNU",
-        "nome": "Raiden Densetsu: Raiden Trad - Hall Dos Conquistadores",
-        "url": "https://www.youtube.com/playlist?list=PLSSy3oK-pcNU",
-        "console": "",
-        "descricao": "50 vídeos"
-      },
       {
         "pid": "PLBFlGjjqy-s0",
         "nome": "Guia de Conquistas - Crash Team Racing (CTR)",
         "url": "https://www.youtube.com/playlist?list=PLBFlGjjqy-s0",
         "console": "",
         "descricao": "50 vídeos"
+      },
+      {
+        "pid": "PLSSy3oK-pcNU",
+        "nome": "Raiden Densetsu: Raiden Trad - Hall Dos Conquistadores",
+        "url": "https://www.youtube.com/playlist?list=PLSSy3oK-pcNU",
+        "console": "",
+        "descricao": "49 vídeos"
       },
       {
         "pid": "PLCebeJpWeQPA",
@@ -293,7 +293,7 @@
   "proxima": null,
   "proximaVertical": null,
   "placar": {
-    "atualizado": "2026-12-22T23:59:14.109Z",
+    "atualizado": "2026-12-23T04:42:45.890Z",
     "consoles": [
       {
         "nome": "PlayStation",
