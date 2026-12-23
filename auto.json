@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-23T18:16:18.094Z",
+  "atualizado": "2026-12-23T23:34:30.695Z",
   "guia": {
     "playlists": [
       {
@@ -89,6 +89,13 @@
         "descricao": "14 vídeos"
       },
       {
+        "pid": "PLTWSAUPEIGhE",
+        "nome": "Penguin Land - Master System",
+        "url": "https://www.youtube.com/playlist?list=PLTWSAUPEIGhE",
+        "console": "Master System",
+        "descricao": "10 vídeos"
+      },
+      {
         "pid": "PLd5Oo3Jc4brM",
         "nome": "Rayman 2: The Great Escape",
         "url": "https://www.youtube.com/playlist?list=PLd5Oo3Jc4brM",
@@ -101,13 +108,6 @@
         "url": "https://www.youtube.com/playlist?list=PL_d68RPEq93fAqqYV9lPkdrOL4Z7j_3TX",
         "console": "",
         "descricao": "9 vídeos"
-      },
-      {
-        "pid": "PLTWSAUPEIGhE",
-        "nome": "Penguin Land - Master System",
-        "url": "https://www.youtube.com/playlist?list=PLTWSAUPEIGhE",
-        "console": "Master System",
-        "descricao": "8 vídeos"
       },
       {
         "pid": "PLM6jjBhHtEtc",
@@ -275,25 +275,28 @@
     "console": ""
   },
   "gameplayAtual": {
-    "id": "y55Bmm2K3Ds",
-    "titulo": "Penguin Land (MS) | LIVE🏆07/32 #08 #halldosconquistadores #filhosdooutropinguim",
-    "data": "2026-12-20T16:22:47Z",
-    "playlist": "lives do canal",
+    "id": "ULxuJrFGnVs",
+    "titulo": "Penguin Land (MS) | LIVE🏆09/32 #09 #halldosconquistadores #filhosdooutropinguim",
+    "data": "2026-12-23T23:34:30.691Z",
+    "playlist": "ao vivo",
     "jogo": {
       "id": 10323,
       "titulo": "Penguin Land",
       "console": "Master System",
       "imagem": "https://media.retroachievements.org/Images/125032.png",
-      "ganhas": 9,
+      "ganhas": 10,
       "conquistas": 32
     }
   },
-  "aoVivo": null,
+  "aoVivo": {
+    "id": "ULxuJrFGnVs",
+    "titulo": "Penguin Land (MS) | LIVE🏆09/32 #09 #halldosconquistadores #filhosdooutropinguim"
+  },
   "aoVivoVertical": null,
   "proxima": null,
   "proximaVertical": null,
   "placar": {
-    "atualizado": "2026-12-23T18:16:18.093Z",
+    "atualizado": "2026-12-23T23:34:30.695Z",
     "consoles": [
       {
         "nome": "PlayStation",
@@ -350,6 +353,15 @@
         "tempoSeg": 116606
       },
       {
+        "nome": "Master System",
+        "sigla": "SMS",
+        "platinados": 1,
+        "zerados": 1,
+        "emLive": 1,
+        "emAndamento": 1,
+        "tempoSeg": 68637
+      },
+      {
         "nome": "GameCube",
         "sigla": "G",
         "platinados": 1,
@@ -357,15 +369,6 @@
         "emLive": 0,
         "emAndamento": 1,
         "tempoSeg": 398411
-      },
-      {
-        "nome": "Master System",
-        "sigla": "SMS",
-        "platinados": 1,
-        "zerados": 1,
-        "emLive": 1,
-        "emAndamento": 1,
-        "tempoSeg": 61472
       },
       {
         "nome": "Dreamcast",
@@ -415,6 +418,20 @@
     ],
     "jogos": [
       {
+        "id": 10323,
+        "titulo": "Penguin Land",
+        "console": "Master System",
+        "imagem": "https://media.retroachievements.org/Images/125032.png",
+        "conquistas": 32,
+        "ganhas": 10,
+        "pct": 31,
+        "platinado": false,
+        "zerado": false,
+        "data": "2026-12-23T23:17:12+00:00",
+        "emLive": true,
+        "tempoSeg": 54407
+      },
+      {
         "id": 30150,
         "titulo": "~Hack~ Mario Kart: Double Dash!! Plus",
         "console": "GameCube",
@@ -427,20 +444,6 @@
         "data": "2026-12-23T15:54:19+00:00",
         "emLive": false,
         "tempoSeg": 131195
-      },
-      {
-        "id": 10323,
-        "titulo": "Penguin Land",
-        "console": "Master System",
-        "imagem": "https://media.retroachievements.org/Images/125032.png",
-        "conquistas": 32,
-        "ganhas": 9,
-        "pct": 28,
-        "platinado": false,
-        "zerado": false,
-        "data": "2026-12-20T14:49:43+00:00",
-        "emLive": true,
-        "tempoSeg": 47242
       },
       {
         "id": 114,
@@ -1651,6 +1654,19 @@
   },
   "conquistas": [
     {
+      "id": 570437,
+      "titulo": "Fast as the Wind",
+      "descricao": "Complete round 10 with more than 77 seconds remaining",
+      "pontos": 10,
+      "imagem": "https://media.retroachievements.org/Badge/736233.png",
+      "jogo": "Penguin Land",
+      "jogoId": 10323,
+      "console": "Master System",
+      "jogoImagem": "https://media.retroachievements.org/Images/125032.png",
+      "data": "2026-12-23T23:17:12Z",
+      "hardcore": true
+    },
+    {
       "id": 509291,
       "titulo": "200cc Special Cup 1 Gold",
       "descricao": "Get a Gold Trophy in the 200cc Special Cup 1",
@@ -1739,19 +1755,6 @@
       "console": "GameCube",
       "jogoImagem": "https://media.retroachievements.org/Images/106371.png",
       "data": "2026-12-22T16:49:01Z",
-      "hardcore": true
-    },
-    {
-      "id": 509143,
-      "titulo": "50cc All Cup Tour 1 Gold",
-      "descricao": "Get a Gold Trophy in the 50cc All Cup Tour 1",
-      "pontos": 5,
-      "imagem": "https://media.retroachievements.org/Badge/610171.png",
-      "jogo": "~Hack~ Mario Kart: Double Dash!! Plus",
-      "jogoId": 30150,
-      "console": "GameCube",
-      "jogoImagem": "https://media.retroachievements.org/Images/106371.png",
-      "data": "2026-12-22T16:49:00Z",
       "hardcore": true
     }
   ]
