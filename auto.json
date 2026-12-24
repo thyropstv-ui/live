@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-23T23:34:30.695Z",
+  "atualizado": "2026-12-24T03:45:59.358Z",
   "guia": {
     "playlists": [
       {
@@ -275,28 +275,18 @@
     "console": ""
   },
   "gameplayAtual": {
-    "id": "ULxuJrFGnVs",
-    "titulo": "Penguin Land (MS) | LIVE🏆09/32 #09 #halldosconquistadores #filhosdooutropinguim",
-    "data": "2026-12-23T23:34:30.691Z",
-    "playlist": "ao vivo",
-    "jogo": {
-      "id": 10323,
-      "titulo": "Penguin Land",
-      "console": "Master System",
-      "imagem": "https://media.retroachievements.org/Images/125032.png",
-      "ganhas": 10,
-      "conquistas": 32
-    }
+    "id": "glSO1GPhhXE",
+    "titulo": "Jogos Aleatórios no RetroAchievements | LIVE 🏆#retroachievements",
+    "data": "2026-12-24T03:44:51Z",
+    "playlist": "lives do canal",
+    "jogo": null
   },
-  "aoVivo": {
-    "id": "ULxuJrFGnVs",
-    "titulo": "Penguin Land (MS) | LIVE🏆09/32 #09 #halldosconquistadores #filhosdooutropinguim"
-  },
+  "aoVivo": null,
   "aoVivoVertical": null,
   "proxima": null,
   "proximaVertical": null,
   "placar": {
-    "atualizado": "2026-12-23T23:34:30.695Z",
+    "atualizado": "2026-12-24T03:45:59.358Z",
     "consoles": [
       {
         "nome": "PlayStation",
@@ -353,22 +343,22 @@
         "tempoSeg": 116606
       },
       {
-        "nome": "Master System",
-        "sigla": "SMS",
-        "platinados": 1,
-        "zerados": 1,
-        "emLive": 1,
-        "emAndamento": 1,
-        "tempoSeg": 68637
-      },
-      {
         "nome": "GameCube",
         "sigla": "G",
         "platinados": 1,
         "zerados": 1,
         "emLive": 0,
         "emAndamento": 1,
-        "tempoSeg": 398411
+        "tempoSeg": 404560
+      },
+      {
+        "nome": "Master System",
+        "sigla": "SMS",
+        "platinados": 1,
+        "zerados": 1,
+        "emLive": 1,
+        "emAndamento": 1,
+        "tempoSeg": 74959
       },
       {
         "nome": "Dreamcast",
@@ -418,32 +408,32 @@
     ],
     "jogos": [
       {
-        "id": 10323,
-        "titulo": "Penguin Land",
-        "console": "Master System",
-        "imagem": "https://media.retroachievements.org/Images/125032.png",
-        "conquistas": 32,
-        "ganhas": 10,
-        "pct": 31,
-        "platinado": false,
-        "zerado": false,
-        "data": "2026-12-23T23:17:12+00:00",
-        "emLive": true,
-        "tempoSeg": 54407
-      },
-      {
         "id": 30150,
         "titulo": "~Hack~ Mario Kart: Double Dash!! Plus",
         "console": "GameCube",
         "imagem": "https://media.retroachievements.org/Images/106371.png",
         "conquistas": 358,
-        "ganhas": 72,
-        "pct": 20,
+        "ganhas": 79,
+        "pct": 22,
         "platinado": false,
         "zerado": false,
-        "data": "2026-12-23T15:54:19+00:00",
+        "data": "2026-12-24T03:33:55+00:00",
         "emLive": false,
-        "tempoSeg": 131195
+        "tempoSeg": 137344
+      },
+      {
+        "id": 10323,
+        "titulo": "Penguin Land",
+        "console": "Master System",
+        "imagem": "https://media.retroachievements.org/Images/125032.png",
+        "conquistas": 32,
+        "ganhas": 12,
+        "pct": 38,
+        "platinado": false,
+        "zerado": false,
+        "data": "2026-12-24T01:18:34+00:00",
+        "emLive": true,
+        "tempoSeg": 60729
       },
       {
         "id": 114,
@@ -1654,107 +1644,107 @@
   },
   "conquistas": [
     {
-      "id": 570437,
-      "titulo": "Fast as the Wind",
-      "descricao": "Complete round 10 with more than 77 seconds remaining",
+      "id": 509228,
+      "titulo": "150cc Flower Cup 5 Perfect",
+      "descricao": "Get a Perfect Score in the 150cc Flower Cup 5",
       "pontos": 10,
-      "imagem": "https://media.retroachievements.org/Badge/736233.png",
+      "imagem": "https://media.retroachievements.org/Badge/610259.png",
+      "jogo": "~Hack~ Mario Kart: Double Dash!! Plus",
+      "jogoId": 30150,
+      "console": "GameCube",
+      "jogoImagem": "https://media.retroachievements.org/Images/106371.png",
+      "data": "2026-12-24T03:33:55Z",
+      "hardcore": true
+    },
+    {
+      "id": 509227,
+      "titulo": "150cc Flower Cup 5 Gold",
+      "descricao": "Get a Gold Trophy in the 150cc Flower Cup 5",
+      "pontos": 5,
+      "imagem": "https://media.retroachievements.org/Badge/610258.png",
+      "jogo": "~Hack~ Mario Kart: Double Dash!! Plus",
+      "jogoId": 30150,
+      "console": "GameCube",
+      "jogoImagem": "https://media.retroachievements.org/Images/106371.png",
+      "data": "2026-12-24T03:33:55Z",
+      "hardcore": true
+    },
+    {
+      "id": 509218,
+      "titulo": "150cc Flower Cup 4 Perfect",
+      "descricao": "Get a Perfect Score in the 150cc Flower Cup 4",
+      "pontos": 10,
+      "imagem": "https://media.retroachievements.org/Badge/610249.png",
+      "jogo": "~Hack~ Mario Kart: Double Dash!! Plus",
+      "jogoId": 30150,
+      "console": "GameCube",
+      "jogoImagem": "https://media.retroachievements.org/Images/106371.png",
+      "data": "2026-12-24T03:18:36Z",
+      "hardcore": true
+    },
+    {
+      "id": 509217,
+      "titulo": "150cc Flower Cup 4 Gold",
+      "descricao": "Get a Gold Trophy in the 150cc Flower Cup 4",
+      "pontos": 5,
+      "imagem": "https://media.retroachievements.org/Badge/610248.png",
+      "jogo": "~Hack~ Mario Kart: Double Dash!! Plus",
+      "jogoId": 30150,
+      "console": "GameCube",
+      "jogoImagem": "https://media.retroachievements.org/Images/106371.png",
+      "data": "2026-12-24T03:06:16Z",
+      "hardcore": true
+    },
+    {
+      "id": 509208,
+      "titulo": "150cc Flower Cup 3 Perfect",
+      "descricao": "Get a Perfect Score in the 150cc Flower Cup 3",
+      "pontos": 10,
+      "imagem": "https://media.retroachievements.org/Badge/610239.png",
+      "jogo": "~Hack~ Mario Kart: Double Dash!! Plus",
+      "jogoId": 30150,
+      "console": "GameCube",
+      "jogoImagem": "https://media.retroachievements.org/Images/106371.png",
+      "data": "2026-12-24T02:53:06Z",
+      "hardcore": true
+    },
+    {
+      "id": 509198,
+      "titulo": "150cc Flower Cup 2 Perfect",
+      "descricao": "Get a Perfect Score in the 150cc Flower Cup 2",
+      "pontos": 10,
+      "imagem": "https://media.retroachievements.org/Badge/610229.png",
+      "jogo": "~Hack~ Mario Kart: Double Dash!! Plus",
+      "jogoId": 30150,
+      "console": "GameCube",
+      "jogoImagem": "https://media.retroachievements.org/Images/106371.png",
+      "data": "2026-12-24T02:37:24Z",
+      "hardcore": true
+    },
+    {
+      "id": 509187,
+      "titulo": "150cc Flower Cup 1 Gold",
+      "descricao": "Get a Gold Trophy in the 150cc Flower Cup 1",
+      "pontos": 5,
+      "imagem": "https://media.retroachievements.org/Badge/610218.png",
+      "jogo": "~Hack~ Mario Kart: Double Dash!! Plus",
+      "jogoId": 30150,
+      "console": "GameCube",
+      "jogoImagem": "https://media.retroachievements.org/Images/106371.png",
+      "data": "2026-12-24T02:23:20Z",
+      "hardcore": true
+    },
+    {
+      "id": 570643,
+      "titulo": "Do I Really Have to Do This?",
+      "descricao": "Complete rounds 11 through 15 consecutively without breaking the egg. Restart from the starting round using the level select menu",
+      "pontos": 10,
+      "imagem": "https://media.retroachievements.org/Badge/671028.png",
       "jogo": "Penguin Land",
       "jogoId": 10323,
       "console": "Master System",
       "jogoImagem": "https://media.retroachievements.org/Images/125032.png",
-      "data": "2026-12-23T23:17:12Z",
-      "hardcore": true
-    },
-    {
-      "id": 509291,
-      "titulo": "200cc Special Cup 1 Gold",
-      "descricao": "Get a Gold Trophy in the 200cc Special Cup 1",
-      "pontos": 5,
-      "imagem": "https://media.retroachievements.org/Badge/610322.png",
-      "jogo": "~Hack~ Mario Kart: Double Dash!! Plus",
-      "jogoId": 30150,
-      "console": "GameCube",
-      "jogoImagem": "https://media.retroachievements.org/Images/106371.png",
-      "data": "2026-12-23T15:54:19Z",
-      "hardcore": true
-    },
-    {
-      "id": 509289,
-      "titulo": "200cc Star Cup 1 Gold",
-      "descricao": "Get a Gold Trophy in the 200cc Star Cup 1",
-      "pontos": 5,
-      "imagem": "https://media.retroachievements.org/Badge/610320.png",
-      "jogo": "~Hack~ Mario Kart: Double Dash!! Plus",
-      "jogoId": 30150,
-      "console": "GameCube",
-      "jogoImagem": "https://media.retroachievements.org/Images/106371.png",
-      "data": "2026-12-23T15:26:13Z",
-      "hardcore": true
-    },
-    {
-      "id": 509288,
-      "titulo": "200cc Flower Cup 1 Perfect",
-      "descricao": "Get a Perfect Score in the 200cc Flower Cup 1",
-      "pontos": 10,
-      "imagem": "https://media.retroachievements.org/Badge/610319.png",
-      "jogo": "~Hack~ Mario Kart: Double Dash!! Plus",
-      "jogoId": 30150,
-      "console": "GameCube",
-      "jogoImagem": "https://media.retroachievements.org/Images/106371.png",
-      "data": "2026-12-23T15:13:32Z",
-      "hardcore": true
-    },
-    {
-      "id": 509287,
-      "titulo": "200cc Flower Cup 1 Gold",
-      "descricao": "Get a Gold Trophy in the 200cc Flower Cup 1",
-      "pontos": 5,
-      "imagem": "https://media.retroachievements.org/Badge/610318.png",
-      "jogo": "~Hack~ Mario Kart: Double Dash!! Plus",
-      "jogoId": 30150,
-      "console": "GameCube",
-      "jogoImagem": "https://media.retroachievements.org/Images/106371.png",
-      "data": "2026-12-23T15:13:32Z",
-      "hardcore": true
-    },
-    {
-      "id": 509185,
-      "titulo": "150cc Mushroom Cup 1 Gold",
-      "descricao": "Get a Gold Trophy in the 150cc Mushroom Cup 1",
-      "pontos": 5,
-      "imagem": "https://media.retroachievements.org/Badge/610216.png",
-      "jogo": "~Hack~ Mario Kart: Double Dash!! Plus",
-      "jogoId": 30150,
-      "console": "GameCube",
-      "jogoImagem": "https://media.retroachievements.org/Images/106371.png",
-      "data": "2026-12-23T15:01:20Z",
-      "hardcore": true
-    },
-    {
-      "id": 509186,
-      "titulo": "150cc Mushroom Cup 1 Perfect",
-      "descricao": "Get a Perfect Score in the 150cc Mushroom Cup 1",
-      "pontos": 10,
-      "imagem": "https://media.retroachievements.org/Badge/610217.png",
-      "jogo": "~Hack~ Mario Kart: Double Dash!! Plus",
-      "jogoId": 30150,
-      "console": "GameCube",
-      "jogoImagem": "https://media.retroachievements.org/Images/106371.png",
-      "data": "2026-12-23T15:01:20Z",
-      "hardcore": true
-    },
-    {
-      "id": 509144,
-      "titulo": "50cc All Cup Tour 1 Perfect",
-      "descricao": "Get a Perfect Score in the 50cc All Cup Tour 1",
-      "pontos": 10,
-      "imagem": "https://media.retroachievements.org/Badge/610196.png",
-      "jogo": "~Hack~ Mario Kart: Double Dash!! Plus",
-      "jogoId": 30150,
-      "console": "GameCube",
-      "jogoImagem": "https://media.retroachievements.org/Images/106371.png",
-      "data": "2026-12-22T16:49:01Z",
+      "data": "2026-12-24T01:18:34Z",
       "hardcore": true
     }
   ]
