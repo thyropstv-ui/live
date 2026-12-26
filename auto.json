@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-26T19:09:50.050Z",
+  "atualizado": "2026-12-26T23:09:46.241Z",
   "guia": {
     "playlists": [
       {
@@ -277,19 +277,16 @@
   "gameplayAtual": {
     "id": "u3xTl3fBs9s",
     "titulo": "Digimons Recomps | LIVE",
-    "data": "2026-12-26T19:09:50.044Z",
-    "playlist": "ao vivo",
+    "data": "2026-12-26T21:17:08Z",
+    "playlist": "lives do canal",
     "jogo": null
   },
-  "aoVivo": {
-    "id": "u3xTl3fBs9s",
-    "titulo": "Digimons Recomps | LIVE"
-  },
+  "aoVivo": null,
   "aoVivoVertical": null,
   "proxima": null,
   "proximaVertical": null,
   "placar": {
-    "atualizado": "2026-12-26T19:09:50.049Z",
+    "atualizado": "2026-12-26T23:09:46.240Z",
     "consoles": [
       {
         "nome": "PlayStation",
