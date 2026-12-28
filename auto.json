@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-28T08:54:09.936Z",
+  "atualizado": "2026-12-28T19:29:52.001Z",
   "guia": {
     "playlists": [
       {
@@ -93,7 +93,7 @@
         "nome": "Penguin Land - Master System",
         "url": "https://www.youtube.com/playlist?list=PLTWSAUPEIGhE",
         "console": "Master System",
-        "descricao": "10 vídeos"
+        "descricao": "11 vídeos"
       },
       {
         "pid": "PLd5Oo3Jc4brM",
@@ -275,18 +275,24 @@
     "console": ""
   },
   "gameplayAtual": {
-    "id": "u3xTl3fBs9s",
+    "id": "sHdnmcmrlzE",
     "titulo": "Digimons Recomps | LIVE",
-    "data": "2026-12-26T21:17:08Z",
-    "playlist": "lives do canal",
+    "data": "2026-12-28T19:29:51.995Z",
+    "playlist": "ao vivo",
     "jogo": null
   },
-  "aoVivo": null,
-  "aoVivoVertical": null,
+  "aoVivo": {
+    "id": "sHdnmcmrlzE",
+    "titulo": "Digimons Recomps | LIVE"
+  },
+  "aoVivoVertical": {
+    "id": "na312WRz5wI",
+    "titulo": "📱 VERTICAL | Digimons Recomps | LIVE"
+  },
   "proxima": null,
   "proximaVertical": null,
   "placar": {
-    "atualizado": "2026-12-28T08:54:09.934Z",
+    "atualizado": "2026-12-28T19:29:52.000Z",
     "consoles": [
       {
         "nome": "PlayStation",
@@ -374,7 +380,7 @@
         "sigla": "NDS",
         "platinados": 1,
         "zerados": 1,
-        "emLive": 1,
+        "emLive": 0,
         "emAndamento": 0,
         "tempoSeg": 185530
       },
@@ -1160,7 +1166,7 @@
         "platinado": true,
         "zerado": true,
         "data": "2025-11-19T19:47:46+00:00",
-        "emLive": true,
+        "emLive": false,
         "tempoSeg": 185530
       },
       {
