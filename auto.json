@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-29T10:07:24.438Z",
+  "atualizado": "2026-12-29T18:20:27.800Z",
   "guia": {
     "playlists": [
       {
@@ -275,18 +275,24 @@
     "console": ""
   },
   "gameplayAtual": {
-    "id": "sHdnmcmrlzE",
+    "id": "kfpcDTY4MlU",
     "titulo": "Digimons Recomps | LIVE",
-    "data": "2026-12-28T23:03:16Z",
-    "playlist": "lives do canal",
+    "data": "2026-12-29T18:20:27.794Z",
+    "playlist": "ao vivo",
     "jogo": null
   },
-  "aoVivo": null,
-  "aoVivoVertical": null,
+  "aoVivo": {
+    "id": "kfpcDTY4MlU",
+    "titulo": "Digimons Recomps | LIVE"
+  },
+  "aoVivoVertical": {
+    "id": "RsiDXPfKAes",
+    "titulo": "📱 VERTICAL | Digimons Recomps | LIVE"
+  },
   "proxima": null,
   "proximaVertical": null,
   "placar": {
-    "atualizado": "2026-12-29T10:07:24.437Z",
+    "atualizado": "2026-12-29T18:20:27.799Z",
     "consoles": [
       {
         "nome": "PlayStation",
