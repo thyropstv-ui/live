@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-31T15:49:19.021Z",
+  "atualizado": "2026-12-31T21:36:36.802Z",
   "guia": {
     "playlists": [
       {
@@ -108,6 +108,13 @@
         "url": "https://www.youtube.com/playlist?list=PL_d68RPEq93fAqqYV9lPkdrOL4Z7j_3TX",
         "console": "",
         "descricao": "9 vídeos"
+      },
+      {
+        "pid": "PLWG-AD0z2tD8",
+        "nome": "Digimon World Reloaded",
+        "url": "https://www.youtube.com/playlist?list=PLWG-AD0z2tD8",
+        "console": "",
+        "descricao": "8 vídeos"
       },
       {
         "pid": "PLM6jjBhHtEtc",
@@ -275,9 +282,9 @@
     "console": ""
   },
   "gameplayAtual": {
-    "id": "UMDitdBt_-4",
+    "id": "ERtddvDBUlM",
     "titulo": "Digimons Recomps | LIVE",
-    "data": "2026-12-30T16:04:26Z",
+    "data": "2026-12-31T20:54:38Z",
     "playlist": "lives do canal",
     "jogo": null
   },
@@ -286,7 +293,7 @@
   "proxima": null,
   "proximaVertical": null,
   "placar": {
-    "atualizado": "2026-12-31T15:49:19.020Z",
+    "atualizado": "2026-12-31T21:36:36.801Z",
     "consoles": [
       {
         "nome": "PlayStation",
