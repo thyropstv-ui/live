@@ -1,5 +1,5 @@
 {
-  "atualizado": "2027-01-01T10:21:14.745Z",
+  "atualizado": "2027-01-01T18:36:10.251Z",
   "guia": {
     "playlists": [
       {
@@ -282,18 +282,24 @@
     "console": ""
   },
   "gameplayAtual": {
-    "id": "ERtddvDBUlM",
-    "titulo": "Digimons Recomps | LIVE",
-    "data": "2026-12-31T20:54:38Z",
-    "playlist": "lives do canal",
+    "id": "AiGjO9WQEKo",
+    "titulo": "Jogos Aleatórios no RetroAchievements | LIVE",
+    "data": "2027-01-01T18:36:10.244Z",
+    "playlist": "ao vivo",
     "jogo": null
   },
-  "aoVivo": null,
-  "aoVivoVertical": null,
+  "aoVivo": {
+    "id": "AiGjO9WQEKo",
+    "titulo": "Jogos Aleatórios no RetroAchievements | LIVE"
+  },
+  "aoVivoVertical": {
+    "id": "bbggjb0AqNA",
+    "titulo": "📱 VERTICAL | Jogos Aleatórios no RetroAchievements | LIVE"
+  },
   "proxima": null,
   "proximaVertical": null,
   "placar": {
-    "atualizado": "2027-01-01T10:21:14.744Z",
+    "atualizado": "2027-01-01T18:36:10.249Z",
     "consoles": [
       {
         "nome": "PlayStation",
