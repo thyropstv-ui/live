@@ -1,5 +1,5 @@
 {
-  "atualizado": "2027-01-01T18:36:10.251Z",
+  "atualizado": "2027-01-02T00:18:48.184Z",
   "guia": {
     "playlists": [
       {
@@ -14,7 +14,7 @@
         "nome": "Raiden Densetsu: Raiden Trad - Hall Dos Conquistadores",
         "url": "https://www.youtube.com/playlist?list=PLSSy3oK-pcNU",
         "console": "",
-        "descricao": "49 vídeos"
+        "descricao": "48 vídeos"
       },
       {
         "pid": "PLCebeJpWeQPA",
@@ -284,22 +284,16 @@
   "gameplayAtual": {
     "id": "AiGjO9WQEKo",
     "titulo": "Jogos Aleatórios no RetroAchievements | LIVE",
-    "data": "2027-01-01T18:36:10.244Z",
-    "playlist": "ao vivo",
+    "data": "2027-01-01T23:58:38Z",
+    "playlist": "lives do canal",
     "jogo": null
   },
-  "aoVivo": {
-    "id": "AiGjO9WQEKo",
-    "titulo": "Jogos Aleatórios no RetroAchievements | LIVE"
-  },
-  "aoVivoVertical": {
-    "id": "bbggjb0AqNA",
-    "titulo": "📱 VERTICAL | Jogos Aleatórios no RetroAchievements | LIVE"
-  },
+  "aoVivo": null,
+  "aoVivoVertical": null,
   "proxima": null,
   "proximaVertical": null,
   "placar": {
-    "atualizado": "2027-01-01T18:36:10.249Z",
+    "atualizado": "2027-01-02T00:18:48.183Z",
     "consoles": [
       {
         "nome": "PlayStation",
