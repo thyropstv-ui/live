@@ -1,5 +1,5 @@
 {
-  "atualizado": "2027-01-02T07:16:53.241Z",
+  "atualizado": "2027-01-02T14:53:08.340Z",
   "guia": {
     "playlists": [
       {
@@ -282,18 +282,24 @@
     "console": ""
   },
   "gameplayAtual": {
-    "id": "AiGjO9WQEKo",
+    "id": "jXHE6gOhME0",
     "titulo": "Jogos Aleatórios no RetroAchievements | LIVE",
-    "data": "2027-01-01T23:58:38Z",
-    "playlist": "lives do canal",
+    "data": "2027-01-02T14:53:08.335Z",
+    "playlist": "ao vivo",
     "jogo": null
   },
-  "aoVivo": null,
-  "aoVivoVertical": null,
+  "aoVivo": {
+    "id": "jXHE6gOhME0",
+    "titulo": "Jogos Aleatórios no RetroAchievements | LIVE"
+  },
+  "aoVivoVertical": {
+    "id": "yXf7pzGd-2k",
+    "titulo": "📱 VERTICAL | Jogos Aleatórios no RetroAchievements | LIVE"
+  },
   "proxima": null,
   "proximaVertical": null,
   "placar": {
-    "atualizado": "2027-01-02T07:16:53.239Z",
+    "atualizado": "2027-01-02T14:53:08.339Z",
     "consoles": [
       {
         "nome": "PlayStation",
